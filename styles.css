@@ -107,6 +107,7 @@ img { max-width: 100%; display: block; }
   background: transparent; text-align: left;
 }
 .workspace:hover { background: var(--surface-2); }
+.brand-logo { width: 24px; height: 26px; display: block; flex: none; }
 .ws-mark {
   width: 24px; height: 24px; border-radius: 6px; flex: none;
   display: grid; place-items: center;
