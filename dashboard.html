@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard · 1Above Security</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="app">
+  <button class="nav-scrim" type="button" data-nav-scrim hidden aria-label="Close navigation"></button>
+  <aside class="sidebar" id="sidebar" aria-label="Sidebar">
+  <button class="workspace" type="button" data-toast="Workspace switcher" aria-haspopup="menu">
+    <span class="ws-mark" aria-hidden="true">1A</span>
+    <span class="ws-name">Northstar Health</span>
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg>
+  </button>
+  <button class="find-btn" type="button" data-open-palette aria-label="Find, Command K">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Find</span><span class="kbd" aria-hidden="true">⌘K</span>
+  </button>
+  <nav class="nav" aria-label="Main">
+    <a class="nav-item" href="home.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-7h6v7"/></svg><span>Home</span></a>
+<a class="nav-item" href="dashboard.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Dashboard</span></a>
+<a class="nav-item" href="assessment-wizard.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M9 11h6"/><path d="M9 15h6"/></svg><span>Assessments</span></a>
+<a class="nav-item" href="findings.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span>Findings</span><span class="nav-badge" aria-label="3 open findings">3</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M6 8.5v7"/><path d="M18 15.5V11a3 3 0 0 0-3-3h-2.5"/><path d="m14 5.5-2.5 2.5L14 10.5"/></svg><span>Continuous</span></a>
+<a class="nav-item" href="supply-chain.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4 7.5 8 4.5 8-4.5"/><path d="M12 12v9"/></svg><span>Supply Chain</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></svg><span>Containers</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 0 0-7.1 7.1l1.7 1.7L12 21l7.1-6.6 1.7-1.7a5 5 0 0 0 0-7.1Z"/><path d="M3.5 12h4l1.5-3 2.5 6 2-4 1.5 1h5.5"/></svg><span>Devices</span></a>
+    <div class="nav-sep" role="separator"></div>
+    <a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg><span>Environments & Assets</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6Z"/></svg><span>Repositories</span></a>
+<a class="nav-item" href="vendor-network.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 8 0l2.8 2.7a2 2 0 1 1-2.8 2.8"/><path d="m2 14 4 4"/><path d="m4 12 4 4"/></svg><span>Vendor Network</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.07 4.93A10 10 0 0 0 6.99 3.34"/><path d="M2.29 9.62a10 10 0 1 0 19.02-1.27"/><path d="M16.24 7.76a6 6 0 1 0-8.01 8.91"/><circle cx="12" cy="12" r="2"/><path d="m13.41 10.59 5.66-5.66"/></svg><span>Discovery</span></a>
+<a class="nav-item" href="knowledge.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11v17H4.5A2.5 2.5 0 0 1 2 17.5v-12Z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13v17h6.5a2.5 2.5 0 0 0 2.5-2.5v-12Z"/><path d="M6 7h2M6 11h2M16 7h2M16 11h2"/></svg><span>Knowledge</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-4"/><path d="M9 7V2"/><path d="M15 7V2"/><path d="M6 7h12v4a6 6 0 0 1-12 0V7Z"/></svg><span>Integrations</span></a>
+<a class="nav-item" href="api-access.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 8.8-8.8"/><path d="m17 6 2.5 2.5"/><path d="m14.5 8.5 2.5 2.5"/></svg><span>API</span></a>
+  </nav>
+  <div class="nav-bottom">
+    <a class="nav-item" href="settings.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.2 2h-.4a2 2 0 0 0-2 2v.2a2 2 0 0 1-1 1.7l-.4.3a2 2 0 0 1-2 0l-.2-.1a2 2 0 0 0-2.7.7l-.2.4a2 2 0 0 0 .7 2.7l.2.1a2 2 0 0 1 1 1.7v.5a2 2 0 0 1-1 1.7l-.2.1a2 2 0 0 0-.7 2.7l.2.4a2 2 0 0 0 2.7.7l.2-.1a2 2 0 0 1 2 0l.4.3a2 2 0 0 1 1 1.7V20a2 2 0 0 0 2 2h.4a2 2 0 0 0 2-2v-.2a2 2 0 0 1 1-1.7l.4-.3a2 2 0 0 1 2 0l.2.1a2 2 0 0 0 2.7-.7l.2-.4a2 2 0 0 0-.7-2.7l-.2-.1a2 2 0 0 1-1-1.7v-.5a2 2 0 0 1 1-1.7l.2-.1a2 2 0 0 0 .7-2.7l-.2-.4a2 2 0 0 0-2.7-.7l-.2.1a2 2 0 0 1-2 0l-.4-.3a2 2 0 0 1-1-1.7V4a2 2 0 0 0-2-2Z"/><circle cx="12" cy="12" r="3"/></svg><span>Settings</span></a>
+    <div class="account">
+      <span class="avatar" aria-hidden="true">DR</span>
+      <span>
+        <span class="acc-name" style="display:block">Dana Reyes</span>
+        <span class="acc-mail" style="display:block">dana@northstar.example</span>
+      </span>
+    </div>
+  </div>
+</aside>
+  <div class="main-wrap">
+    <header class="mobile-bar">
+      <button class="icon-btn" type="button" data-nav-toggle aria-label="Menu" aria-expanded="false" aria-controls="sidebar"><svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      <span class="ws-mark" aria-hidden="true">1A</span>
+      <span class="ws-name">Northstar Health</span>
+      <span class="avatar" aria-hidden="true">DR</span>
+    </header>
+    <main class="main" id="content" tabindex="-1">
+      <div class="page">
+
+<div class="page-head">
+  <h1>Good afternoon, Dana</h1>
+  <div class="head-actions">
+    <span class="select-wrap"><select class="select" aria-label="Date range"><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option></select><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+    <a class="btn btn-primary" href="assessment-wizard.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> New assessment</a>
+  </div>
+</div>
+
+<div class="kpis dash-kpis" aria-label="Summary">
+  <div class="kpi"><div class="kpi-label">Verification coverage</div><div class="kpi-value">86%</div><div class="kpi-sub">4,120 of 4,800 valid checks</div></div>
+  <div class="kpi"><div class="kpi-label">Open findings</div><div class="kpi-value">5</div><div class="kpi-sub">3 confirmed · 2 reported</div></div>
+  <div class="kpi"><div class="kpi-label">Findings</div><div class="kpi-value">12</div><div class="kpi-sub">8 deterministic<br>4 continuous</div></div>
+  <div class="kpi"><div class="kpi-label">Fix rate</div><div class="kpi-value">50%</div><div class="kpi-sub">2 of 4 fixes verified</div></div>
+  <div class="kpi"><div class="kpi-label">Assessments</div><div class="kpi-value">18</div><div class="kpi-sub">16 completed · 2 scheduled</div></div>
+  <div class="kpi"><div class="kpi-label">Reports</div><div class="kpi-value">6</div><div class="kpi-sub">4 ready · 2 drafts</div></div>
+</div>
+
+<div class="dash-grid">
+  <section class="card" aria-labelledby="fot-title">
+    <div class="card-head">
+      <h2 class="card-title" id="fot-title">Findings Over Time</h2>
+      <div class="seg" role="tablist" aria-label="Findings over time filter">
+        <button type="button" role="tab" aria-selected="true" data-tab-group="chart" data-tab="all">All</button>
+        <button type="button" role="tab" aria-selected="false" data-tab-group="chart" data-tab="deterministic">Deterministic</button>
+        <button type="button" role="tab" aria-selected="false" data-tab-group="chart" data-tab="continuous">Continuous</button>
+        <button type="button" role="tab" aria-selected="false" data-tab-group="chart" data-tab="leads">AI leads</button>
+      </div>
+    </div>
+    <div class="card-body">
+<div data-panel-group="chart" data-panel="all" class="tab-panel"><div class="chart" role="img" aria-label="All findings: 12 findings from July to December">
+  <div class="chart-y" aria-hidden="true"><span>4</span><span>3</span><span>2</span><span>1</span><span>0</span></div>
+  <div class="chart-plot">
+    <div class="chart-grid" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="chart-cols"><div class="chart-col"><div class="chart-stack" aria-hidden="true"><div class="chart-seg low" style="height:30px" title="Low 1"></div></div></div><div class="chart-col"><div class="chart-stack" aria-hidden="true"><div class="chart-seg high" style="height:30px" title="High 1"></div><div class="chart-seg low" style="height:30px" title="Low 1"></div></div></div><div class="chart-col"><div class="chart-stack" aria-hidden="true"><div class="chart-seg medium" style="height:30px" title="Medium 1"></div></div></div><div class="chart-col"><div class="chart-stack" aria-hidden="true"><div class="chart-seg medium" style="height:30px" title="Medium 1"></div><div class="chart-seg low" style="height:30px" title="Low 1"></div></div></div><div class="chart-col"><div class="chart-stack" aria-hidden="true"><div class="chart-seg high" style="height:30px" title="High 1"></div><div class="chart-seg medium" style="height:30px" title="Medium 1"></div></div></div><div class="chart-col"><div class="chart-stack" aria-hidden="true"><div class="chart-seg critical" style="height:30px" title="Critical 1"></div><div class="chart-seg high" style="height:30px" title="High 1"></div><div class="chart-seg medium" style="height:60px" title="Medium 2"></div></div></div></div>
+  </div>
+</div>
+<div class="chart-labels" aria-hidden="true"><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div></div>
+<div data-panel-group="chart" data-panel="deterministic" class="tab-panel" hidden><div class="chart" role="img" aria-label="Deterministic findings: 8 findings from July to December">
+  <div class="chart-y" aria-hidden="true"><span>4</span><span>3</span><span>2</span><span>1</span><span>0</span></div>
+  <div class="chart-plot">
+    <div class="chart-grid" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="chart-cols"><div class="chart-col"><div class="chart-stack" aria-hidden="true"><div class="chart-seg low" style="height:30px" title="Low 1"></div></div></div><div class="chart-col"><div class="chart-stack" aria-hidden="true"><div class="chart-seg high" style="height:30px" title="High 1"></div></div></div><div class="chart-col"><div class="chart-stack" aria-hidden="true"><div class="chart-seg medium" style="height:30px" title="Medium 1"></div></div></div><div class="chart-col"><div class="chart-stack" aria-hidden="true"><div class="chart-seg low" style="height:30px" title="Low 1"></div></div></div><div class="chart-col"><div class="chart-stack" aria-hidden="true"><div class="chart-seg high" style="height:30px" title="High 1"></div><div class="chart-seg medium" style="height:30px" title="Medium 1"></div></div></div><div class="chart-col"><div class="chart-stack" aria-hidden="true"><div class="chart-seg critical" style="height:30px" title="Critical 1"></div><div class="chart-seg medium" style="height:30px" title="Medium 1"></div></div></div></div>
+  </div>
+</div>
+<div class="chart-labels" aria-hidden="true"><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div></div>
+<div data-panel-group="chart" data-panel="continuous" class="tab-panel" hidden><div class="chart" role="img" aria-label="Continuous findings: 4 findings from July to December">
+  <div class="chart-y" aria-hidden="true"><span>4</span><span>3</span><span>2</span><span>1</span><span>0</span></div>
+  <div class="chart-plot">
+    <div class="chart-grid" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="chart-cols"><div class="chart-col"><div class="chart-stack" aria-hidden="true"></div></div><div class="chart-col"><div class="chart-stack" aria-hidden="true"><div class="chart-seg low" style="height:30px" title="Low 1"></div></div></div><div class="chart-col"><div class="chart-stack" aria-hidden="true"></div></div><div class="chart-col"><div class="chart-stack" aria-hidden="true"><div class="chart-seg low" style="height:30px" title="Low 1"></div></div></div><div class="chart-col"><div class="chart-stack" aria-hidden="true"><div class="chart-seg low" style="height:30px" title="Low 1"></div></div></div><div class="chart-col"><div class="chart-stack" aria-hidden="true"><div class="chart-seg medium" style="height:30px" title="Medium 1"></div></div></div></div>
+  </div>
+</div>
+<div class="chart-labels" aria-hidden="true"><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div></div>
+<div data-panel-group="chart" data-panel="leads" class="tab-panel" hidden>
+  <div class="chart-empty"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.07 4.93A10 10 0 0 0 6.99 3.34"/><path d="M2.29 9.62a10 10 0 1 0 19.02-1.27"/><path d="M16.24 7.76a6 6 0 1 0-8.01 8.91"/><circle cx="12" cy="12" r="2"/><path d="m13.41 10.59 5.66-5.66"/></svg><span>No AI leads in this period</span><a class="btn btn-sm btn-primary" href="assessment-wizard.html">Configure AI discovery</a></div>
+</div></div>
+  </section>
+
+  <section class="card" aria-labelledby="sev-title">
+    <div class="card-head"><h2 class="card-title" id="sev-title">Open by Severity</h2><span class="muted" style="font-size:12px">5 open</span></div>
+    <div class="card-body" style="display:flex;flex-direction:column">
+      <div class="sev-list">
+        <div class="sev-row"><span class="sev-row-label"><span class="sev-dot critical"></span>Critical</span><span class="sev-row-bar"><span class="critical" style="width:33%"></span></span><span class="sev-row-count">1</span></div>
+        <div class="sev-row"><span class="sev-row-label"><span class="sev-dot high"></span>High</span><span class="sev-row-bar"><span class="high" style="width:100%"></span></span><span class="sev-row-count">3</span></div>
+        <div class="sev-row"><span class="sev-row-label"><span class="sev-dot medium"></span>Medium</span><span class="sev-row-bar"><span class="medium" style="width:33%"></span></span><span class="sev-row-count">1</span></div>
+      </div>
+      <div class="sev-foot">
+        <div class="sev-foot-row"><span>Oldest open</span><span>F-1024 · 1d ago</span></div>
+        <div class="sev-foot-row" style="margin-top:6px"><span>Awaiting retest</span><span>4 fixes</span></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="dash-grid">
+  <section class="card" aria-labelledby="heat-title">
+    <div class="card-head">
+      <h2 class="card-title" id="heat-title">Assessment Activity</h2>
+      <div class="heat-legend" aria-hidden="true"><span>Less</span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell l2"></span><span class="heat-cell l3"></span><span class="heat-cell l4"></span><span>More</span></div>
+    </div>
+    <div class="card-body"><div class="heat-wrap">
+  <div class="heat-days" aria-hidden="true"><span>Mon</span><span>Wed</span><span>Fri</span></div>
+  <div>
+    <div class="heatmap" role="img" aria-label="Assessment activity heatmap, 36 weeks, 64 assessments"><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell l1"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l2"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell l2"></span><span class="heat-cell"></span><span class="heat-cell l2"></span><span class="heat-cell l1"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l2"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l2"></span><span class="heat-cell l2"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell l2"></span><span class="heat-cell l2"></span><span class="heat-cell l2"></span><span class="heat-cell"></span><span class="heat-cell l2"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l2"></span><span class="heat-cell l2"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l2"></span><span class="heat-cell l1"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell l2"></span><span class="heat-cell l2"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l1"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell"></span><span class="heat-cell l2"></span><span class="heat-cell l4"></span><span class="heat-cell l4"></span><span class="heat-cell l1"></span><span class="heat-cell l3"></span><span class="heat-cell l3"></span><span class="heat-cell l2"></span><span class="heat-cell l4"></span><span class="heat-cell l3"></span><span class="heat-cell l3"></span><span class="heat-cell l1"></span><span class="heat-cell l4"></span><span class="heat-cell l1"></span><span class="heat-cell l4"></span><span class="heat-cell l4"></span><span class="heat-cell l3"></span><span class="heat-cell l2"></span><span class="heat-cell l4"></span><span class="heat-cell l4"></span><span class="heat-cell l1"></span><span class="heat-cell l4"></span><span class="heat-cell l3"></span><span class="heat-cell l3"></span><span class="heat-cell l3"></span><span class="heat-cell l3"></span><span class="heat-cell l3"></span><span class="heat-cell l1"></span><span class="heat-cell l4"></span><span class="heat-cell l2"></span><span class="heat-cell l4"></span><span class="heat-cell l3"></span><span class="heat-cell blank"></span><span class="heat-cell blank"></span><span class="heat-cell blank"></span><span class="heat-cell blank"></span></div>
+    <div class="heat-months" aria-hidden="true"><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div>
+    <div class="heat-foot"><span>64 assessments in 36 weeks</span><span>18 in the last 30 days</span></div>
+  </div>
+</div></div>
+  </section>
+
+  <section class="card" aria-labelledby="recent-title">
+    <div class="card-head"><h2 class="card-title" id="recent-title">Recent Assessments</h2><a class="more" href="assessment-wizard.html">View all <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16"/><path d="m14 6 6 6-6 6"/></svg></a></div>
+    <div class="card-body flush">
+      <table class="table table-card">
+        <caption class="sr-only">Recent assessments</caption>
+        <thead><tr><th scope="col">Assessment</th><th scope="col">Status</th><th scope="col">Started</th></tr></thead>
+        <tbody><tr>
+      <td><div class="cell-main"><span class="type-ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M9 11h6"/><path d="M9 15h6"/></svg></span><div><a class="name-link" href="live-assessment.html">Access Matrix</a><div class="sub">Patient Portal (staging)</div></div></div></td>
+      <td><span class="chip danger" data-status="run:not-clean"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 3h7L21 8.5v7L15.5 21h-7L3 15.5v-7L8.5 3Z"/><path d="M12 8v5"/><path d="M12 16.5h.01"/></svg>Not clean</span></td>
+      <td class="muted nowrap">1h ago</td>
+    </tr><tr>
+      <td><div class="cell-main"><span class="type-ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M9 11h6"/><path d="M9 15h6"/></svg></span><div><a class="name-link" href="finding-detail.html">Access Matrix</a><div class="sub">OpenEMR 8.0.0.3 (staging)</div></div></div></td>
+      <td><span class="chip danger" data-status="run:not-clean"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 3h7L21 8.5v7L15.5 21h-7L3 15.5v-7L8.5 3Z"/><path d="M12 8v5"/><path d="M12 16.5h.01"/></svg>Not clean</span></td>
+      <td class="muted nowrap">5h ago</td>
+    </tr><tr>
+      <td><div class="cell-main"><span class="type-ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M9 11h6"/><path d="M9 15h6"/></svg></span><div><a class="name-link" href="finding-detail.html">Access Matrix</a><div class="sub">HAPI FHIR 8.10 (partition on)</div></div></div></td>
+      <td><span class="chip success" data-status="run:clean"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>Clean</span></td>
+      <td class="muted nowrap">1d ago</td>
+    </tr><tr>
+      <td><div class="cell-main"><span class="type-ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M6 8.5v7"/><path d="M18 15.5V11a3 3 0 0 0-3-3h-2.5"/><path d="m14 5.5-2.5 2.5L14 10.5"/></svg></span><div><a class="name-link" href="finding-detail.html">Continuous</a><div class="sub">HAPI FHIR 8.10 (partition off)</div></div></div></td>
+      <td><span class="chip success" data-status="run:clean"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>Clean</span></td>
+      <td class="muted nowrap">2d ago</td>
+    </tr></tbody>
+      </table>
+    </div>
+  </section>
+</div>
+
+<section class="card" aria-labelledby="watch-title">
+  <div class="card-head">
+    <h2 class="card-title" id="watch-title"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.07 4.93A10 10 0 0 0 6.99 3.34"/><path d="M2.29 9.62a10 10 0 1 0 19.02-1.27"/><path d="M16.24 7.76a6 6 0 1 0-8.01 8.91"/><circle cx="12" cy="12" r="2"/><path d="m13.41 10.59 5.66-5.66"/></svg> Healthcare Watch</h2>
+    <span class="muted" style="font-size:12px">HHS OCR · FDA · CISA ICS · CVE · fetched 09:40 UTC</span>
+  </div>
+  <div class="card-body flush table-scroll">
+    <table class="table watch-table">
+      <caption class="sr-only">Healthcare advisories with provenance</caption>
+      <thead><tr><th scope="col">Severity</th><th scope="col">Advisory</th><th scope="col" class="num">CVSS</th><th scope="col" class="num">EPSS</th><th scope="col">Source</th><th scope="col">Fetched</th></tr></thead>
+      <tbody><tr>
+      <td><span class="sev sev-critical" data-severity="critical"><span class="sev-dot"></span>Critical</span></td>
+      <td><div class="adv-title">CVE-2026-124464 · OpenEMR authorization bypass</div><div class="adv-meta">CWE-639 · affects 8.0.0.3</div></td>
+      <td class="num num-val">9.1</td>
+      <td class="num num-val">0.84</td>
+      <td class="src">CVE · NVD</td>
+      <td class="prov nowrap">22 Dec 09:40 UTC</td>
+    </tr><tr>
+      <td><span class="sev sev-high" data-severity="high"><span class="sev-dot"></span>High</span></td>
+      <td><div class="adv-title">CVE-2026-124449 · OpenEMR SMART scope escalation</div><div class="adv-meta">CWE-863 · affects 8.0.0.3</div></td>
+      <td class="num num-val">8.2</td>
+      <td class="num num-val">0.31</td>
+      <td class="src">CVE · NVD</td>
+      <td class="prov nowrap">22 Dec 09:40 UTC</td>
+    </tr><tr>
+      <td><span class="sev sev-high" data-severity="high"><span class="sev-dot"></span>High</span></td>
+      <td><div class="adv-title">ICSA-26-341-01 · Infusion pump gateway firmware</div><div class="adv-meta">CWE-306 · firmware 3.4.1</div></td>
+      <td class="num num-val">7.8</td>
+      <td class="num num-val">—</td>
+      <td class="src">CISA ICS</td>
+      <td class="prov nowrap">22 Dec 08:15 UTC</td>
+    </tr><tr>
+      <td><span class="sev sev-medium" data-severity="medium"><span class="sev-dot"></span>Medium</span></td>
+      <td><div class="adv-title">HHS OCR · Right-of-access enforcement</div><div class="adv-meta">HIPAA Privacy Rule · settlement</div></td>
+      <td class="num num-val">—</td>
+      <td class="num num-val">—</td>
+      <td class="src">HHS OCR</td>
+      <td class="prov nowrap">22 Dec 07:00 UTC</td>
+    </tr><tr>
+      <td><span class="sev sev-medium" data-severity="medium"><span class="sev-dot"></span>Medium</span></td>
+      <td><div class="adv-title">CVE-2026-124458 · OpenEMR _include compartment leak</div><div class="adv-meta">CWE-200 · affects 8.0.0.3</div></td>
+      <td class="num num-val">6.5</td>
+      <td class="num num-val">0.12</td>
+      <td class="src">CVE · NVD</td>
+      <td class="prov nowrap">22 Dec 09:40 UTC</td>
+    </tr><tr>
+      <td><span class="sev sev-medium" data-severity="medium"><span class="sev-dot"></span>Medium</span></td>
+      <td><div class="adv-title">FDA · Infusion pump software correction</div><div class="adv-meta">Class II · firmware 2.1.7</div></td>
+      <td class="num num-val">—</td>
+      <td class="num num-val">—</td>
+      <td class="src">FDA</td>
+      <td class="prov nowrap">21 Dec 18:30 UTC</td>
+    </tr></tbody>
+    </table>
+  </div>
+</section>
+      </div>
+    </main>
+  </div>
+</div>
+<dialog class="palette" id="palette" aria-labelledby="palette-title">
+  <h2 id="palette-title" class="sr-only">Find</h2>
+  <div class="palette-input">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input type="text" placeholder="Search pages, findings, environments" aria-label="Search">
+    <span class="kbd">Esc</span>
+  </div>
+  <div class="palette-list">
+    <div class="palette-group">Actions</div>
+    <button class="palette-item" type="button" data-href="assessment-wizard.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>New assessment</span><span class="kbd">G N</span></button>
+    <button class="palette-item" type="button" data-href="vendor-network.html?dialog=request"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 8 0l2.8 2.7a2 2 0 1 1-2.8 2.8"/><path d="m2 14 4 4"/><path d="m4 12 4 4"/></svg><span>Request vendor authorization</span></button>
+    <button class="palette-item" type="button" data-href="knowledge.html?dialog=add-knowledge"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11v17H4.5A2.5 2.5 0 0 1 2 17.5v-12Z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13v17h6.5a2.5 2.5 0 0 0 2.5-2.5v-12Z"/><path d="M6 7h2M6 11h2M16 7h2M16 11h2"/></svg><span>Add knowledge</span></button>
+    <div class="palette-group">Pages</div>
+    <button class="palette-item" type="button" data-href="home.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-7h6v7"/></svg><span>Home</span><span class="kbd">G H</span></button>
+    <button class="palette-item" type="button" data-href="dashboard.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Dashboard</span><span class="kbd">G O</span></button>
+    <button class="palette-item" type="button" data-href="findings.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span>Findings</span><span class="kbd">G I</span></button>
+    <button class="palette-item" type="button" data-href="vendor-network.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 8 0l2.8 2.7a2 2 0 1 1-2.8 2.8"/><path d="m2 14 4 4"/><path d="m4 12 4 4"/></svg><span>Vendor Network</span><span class="kbd">G V</span></button>
+    <button class="palette-item" type="button" data-href="knowledge.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11v17H4.5A2.5 2.5 0 0 1 2 17.5v-12Z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13v17h6.5a2.5 2.5 0 0 0 2.5-2.5v-12Z"/><path d="M6 7h2M6 11h2M16 7h2M16 11h2"/></svg><span>Knowledge</span><span class="kbd">G K</span></button>
+    <button class="palette-item" type="button" data-href="api-access.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 8.8-8.8"/><path d="m17 6 2.5 2.5"/><path d="m14.5 8.5 2.5 2.5"/></svg><span>API Access</span><span class="kbd">G Y</span></button>
+    <button class="palette-item" type="button" data-href="trust-page.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg><span>Trust page</span></button>
+    <button class="palette-item" type="button" data-href="settings.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.2 2h-.4a2 2 0 0 0-2 2v.2a2 2 0 0 1-1 1.7l-.4.3a2 2 0 0 1-2 0l-.2-.1a2 2 0 0 0-2.7.7l-.2.4a2 2 0 0 0 .7 2.7l.2.1a2 2 0 0 1 1 1.7v.5a2 2 0 0 1-1 1.7l-.2.1a2 2 0 0 0-.7 2.7l.2.4a2 2 0 0 0 2.7.7l.2-.1a2 2 0 0 1 2 0l.4.3a2 2 0 0 1 1 1.7V20a2 2 0 0 0 2 2h.4a2 2 0 0 0 2-2v-.2a2 2 0 0 1 1-1.7l.4-.3a2 2 0 0 1 2 0l.2.1a2 2 0 0 0 2.7-.7l.2-.4a2 2 0 0 0-.7-2.7l-.2-.1a2 2 0 0 1-1-1.7v-.5a2 2 0 0 1 1-1.7l.2-.1a2 2 0 0 0 .7-2.7l-.2-.4a2 2 0 0 0-2.7-.7l-.2.1a2 2 0 0 1-2 0l-.4-.3a2 2 0 0 1-1-1.7V4a2 2 0 0 0-2-2Z"/><circle cx="12" cy="12" r="3"/></svg><span>Settings</span><span class="kbd">G ,</span></button>
+    <div class="palette-group">Environments &amp; assets</div>
+    <button class="palette-item" type="button" data-href="live-assessment.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18Z"/></svg><span>Patient Portal (staging)</span><span class="kbd">FHIR R4</span></button>
+    <button class="palette-item" type="button" data-href="finding-detail.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18Z"/></svg><span>OpenEMR 8.0.0.3 (staging)</span><span class="kbd">FHIR R4</span></button>
+    <div class="palette-group">Findings</div>
+    <button class="palette-item" type="button" data-href="finding-detail.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span>F-1038 · Patient B record readable by patient A</span></button>
+    <button class="palette-item" type="button" data-href="finding-detail.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span>F-1041 · Patient A reads Patient C record via $everything</span></button>
+  </div>
+  <div class="palette-foot"><span><span class="kbd">↑</span><span class="kbd">↓</span> Move</span><span><span class="kbd">↵</span> Open</span><span><span class="kbd">Esc</span> Close</span></div>
+</dialog>
+<div class="toast-region" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

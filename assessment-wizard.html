@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New assessment · 1Above Security</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="app">
+  <button class="nav-scrim" type="button" data-nav-scrim hidden aria-label="Close navigation"></button>
+  <aside class="sidebar" id="sidebar" aria-label="Sidebar">
+  <button class="workspace" type="button" data-toast="Workspace switcher" aria-haspopup="menu">
+    <span class="ws-mark" aria-hidden="true">1A</span>
+    <span class="ws-name">Northstar Health</span>
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg>
+  </button>
+  <button class="find-btn" type="button" data-open-palette aria-label="Find, Command K">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Find</span><span class="kbd" aria-hidden="true">⌘K</span>
+  </button>
+  <nav class="nav" aria-label="Main">
+    <a class="nav-item" href="home.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-7h6v7"/></svg><span>Home</span></a>
+<a class="nav-item" href="dashboard.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Dashboard</span></a>
+<a class="nav-item" href="assessment-wizard.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M9 11h6"/><path d="M9 15h6"/></svg><span>Assessments</span></a>
+<a class="nav-item" href="findings.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span>Findings</span><span class="nav-badge" aria-label="3 open findings">3</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M6 8.5v7"/><path d="M18 15.5V11a3 3 0 0 0-3-3h-2.5"/><path d="m14 5.5-2.5 2.5L14 10.5"/></svg><span>Continuous</span></a>
+<a class="nav-item" href="supply-chain.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4 7.5 8 4.5 8-4.5"/><path d="M12 12v9"/></svg><span>Supply Chain</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></svg><span>Containers</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 0 0-7.1 7.1l1.7 1.7L12 21l7.1-6.6 1.7-1.7a5 5 0 0 0 0-7.1Z"/><path d="M3.5 12h4l1.5-3 2.5 6 2-4 1.5 1h5.5"/></svg><span>Devices</span></a>
+    <div class="nav-sep" role="separator"></div>
+    <a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg><span>Environments & Assets</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6Z"/></svg><span>Repositories</span></a>
+<a class="nav-item" href="vendor-network.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 8 0l2.8 2.7a2 2 0 1 1-2.8 2.8"/><path d="m2 14 4 4"/><path d="m4 12 4 4"/></svg><span>Vendor Network</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.07 4.93A10 10 0 0 0 6.99 3.34"/><path d="M2.29 9.62a10 10 0 1 0 19.02-1.27"/><path d="M16.24 7.76a6 6 0 1 0-8.01 8.91"/><circle cx="12" cy="12" r="2"/><path d="m13.41 10.59 5.66-5.66"/></svg><span>Discovery</span></a>
+<a class="nav-item" href="knowledge.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11v17H4.5A2.5 2.5 0 0 1 2 17.5v-12Z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13v17h6.5a2.5 2.5 0 0 0 2.5-2.5v-12Z"/><path d="M6 7h2M6 11h2M16 7h2M16 11h2"/></svg><span>Knowledge</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-4"/><path d="M9 7V2"/><path d="M15 7V2"/><path d="M6 7h12v4a6 6 0 0 1-12 0V7Z"/></svg><span>Integrations</span></a>
+<a class="nav-item" href="api-access.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 8.8-8.8"/><path d="m17 6 2.5 2.5"/><path d="m14.5 8.5 2.5 2.5"/></svg><span>API</span></a>
+  </nav>
+  <div class="nav-bottom">
+    <a class="nav-item" href="settings.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.2 2h-.4a2 2 0 0 0-2 2v.2a2 2 0 0 1-1 1.7l-.4.3a2 2 0 0 1-2 0l-.2-.1a2 2 0 0 0-2.7.7l-.2.4a2 2 0 0 0 .7 2.7l.2.1a2 2 0 0 1 1 1.7v.5a2 2 0 0 1-1 1.7l-.2.1a2 2 0 0 0-.7 2.7l.2.4a2 2 0 0 0 2.7.7l.2-.1a2 2 0 0 1 2 0l.4.3a2 2 0 0 1 1 1.7V20a2 2 0 0 0 2 2h.4a2 2 0 0 0 2-2v-.2a2 2 0 0 1 1-1.7l.4-.3a2 2 0 0 1 2 0l.2.1a2 2 0 0 0 2.7-.7l.2-.4a2 2 0 0 0-.7-2.7l-.2-.1a2 2 0 0 1-1-1.7v-.5a2 2 0 0 1 1-1.7l.2-.1a2 2 0 0 0 .7-2.7l-.2-.4a2 2 0 0 0-2.7-.7l-.2.1a2 2 0 0 1-2 0l-.4-.3a2 2 0 0 1-1-1.7V4a2 2 0 0 0-2-2Z"/><circle cx="12" cy="12" r="3"/></svg><span>Settings</span></a>
+    <div class="account">
+      <span class="avatar" aria-hidden="true">DR</span>
+      <span>
+        <span class="acc-name" style="display:block">Dana Reyes</span>
+        <span class="acc-mail" style="display:block">dana@northstar.example</span>
+      </span>
+    </div>
+  </div>
+</aside>
+  <div class="main-wrap">
+    <header class="mobile-bar">
+      <button class="icon-btn" type="button" data-nav-toggle aria-label="Menu" aria-expanded="false" aria-controls="sidebar"><svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      <span class="ws-mark" aria-hidden="true">1A</span>
+      <span class="ws-name">Northstar Health</span>
+      <span class="avatar" aria-hidden="true">DR</span>
+    </header>
+    <main class="main" id="content" tabindex="-1">
+      <div class="page">
+
+<div class="page-head">
+  <h1>New assessment</h1>
+  <div class="head-actions">
+    <button class="btn btn-ghost" type="button" data-toast="Egress IPs 203.0.113.10 · 203.0.113.11"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg> Static IPs</button>
+  </div>
+</div>
+
+<div class="type-grid" role="radiogroup" aria-label="Assessment type">
+<label class="type-card">
+  <input type="radio" name="assess-type" value="access" checked>
+  <span class="type-ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M9 11h6"/><path d="M9 15h6"/></svg></span>
+  <span class="type-body">
+    <span class="type-name" style="display:block">Access Matrix</span>
+    <span class="type-meta" style="display:block">Patient, clinic, app access</span>
+    <span class="type-feat" style="display:block">Five-step confirmed · Schedules</span>
+  </span>
+  <span class="type-radio" aria-hidden="true"></span>
+</label><label class="type-card">
+  <input type="radio" name="assess-type" value="fhir">
+  <span class="type-ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 0 0-7.1 7.1l1.7 1.7L12 21l7.1-6.6 1.7-1.7a5 5 0 0 0 0-7.1Z"/><path d="M3.5 12h4l1.5-3 2.5 6 2-4 1.5 1h5.5"/></svg></span>
+  <span class="type-body">
+    <span class="type-name" style="display:block">FHIR & SMART</span>
+    <span class="type-meta" style="display:block">Scopes, PKCE, TLS, Inferno</span>
+    <span class="type-feat" style="display:block">Honest incomplete · Test users</span>
+  </span>
+  <span class="type-radio" aria-hidden="true"></span>
+</label><label class="type-card">
+  <input type="radio" name="assess-type" value="source">
+  <span class="type-ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5"/><path d="m16 7 5 5-5 5"/><path d="m13.5 4-3 16"/></svg></span>
+  <span class="type-body">
+    <span class="type-name" style="display:block">Source Review</span>
+    <span class="type-meta" style="display:block">Code flaws to leads</span>
+    <span class="type-feat" style="display:block">Proposed fix PR · Repo upload</span>
+  </span>
+  <span class="type-radio" aria-hidden="true"></span>
+</label><label class="type-card">
+  <input type="radio" name="assess-type" value="vendor">
+  <span class="type-ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 8 0l2.8 2.7a2 2 0 1 1-2.8 2.8"/><path d="m2 14 4 4"/><path d="m4 12 4 4"/></svg></span>
+  <span class="type-body">
+    <span class="type-name" style="display:block">Vendor Assessment</span>
+    <span class="type-meta" style="display:block">Third-party domains</span>
+    <span class="type-feat" style="display:block">Vendor consent · Confidential</span>
+  </span>
+  <span class="type-radio" aria-hidden="true"></span>
+</label><label class="type-card">
+  <input type="radio" name="assess-type" value="continuous">
+  <span class="type-ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M6 8.5v7"/><path d="M18 15.5V11a3 3 0 0 0-3-3h-2.5"/><path d="m14 5.5-2.5 2.5L14 10.5"/></svg></span>
+  <span class="type-body">
+    <span class="type-name" style="display:block">Continuous</span>
+    <span class="type-meta" style="display:block">Diff-scoped checks</span>
+    <span class="type-feat" style="display:block">Baseline compare · Severity gate</span>
+  </span>
+  <span class="type-radio" aria-hidden="true"></span>
+</label><label class="type-card">
+  <input type="radio" name="assess-type" value="device">
+  <span class="type-ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+  <span class="type-body">
+    <span class="type-name" style="display:block">Device / Protocol</span>
+    <span class="type-meta" style="display:block">DICOM, HL7 v2 (MLLP)</span>
+    <span class="type-feat" style="display:block">Firmware CVE · CISA ICS</span>
+  </span>
+  <span class="type-radio" aria-hidden="true"></span>
+</label>
+</div>
+
+<div class="wizard" data-wizard>
+  <div class="wizard-main">
+    <div class="wiz-panel" data-step-panel="1">
+      <h2 class="wiz-step-title">Targets</h2>
+      <div class="pick-list" style="border-top:0;margin-top:0">
+        <div class="pick-row">
+          <input type="checkbox" id="tgt-portal" checked aria-label="Patient Portal (staging)">
+          <span class="tile"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18Z"/></svg></span>
+          <div><div class="pick-name"><label for="tgt-portal">Patient Portal (staging)</label></div><div class="pick-url">portal.northstar.example · FHIR R4</div></div>
+          <div class="pick-right"><span class="chip success" data-status="auth:valid"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>Valid</span></div>
+        </div>
+        <div class="pick-row">
+          <input type="checkbox" id="tgt-openemr" aria-label="OpenEMR 8.0.0.3 (staging)">
+          <span class="tile"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18Z"/></svg></span>
+          <div><div class="pick-name"><label for="tgt-openemr">OpenEMR 8.0.0.3 (staging)</label></div><div class="pick-url">openemr.northstar.example · FHIR R4</div></div>
+          <div class="pick-right"><span class="chip success" data-status="auth:valid"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>Valid</span></div>
+        </div>
+        <div class="pick-row">
+          <input type="checkbox" id="tgt-hapi" aria-label="HAPI FHIR 8.10 (partition on)">
+          <span class="tile"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18Z"/></svg></span>
+          <div><div class="pick-name"><label for="tgt-hapi">HAPI FHIR 8.10 (partition on)</label></div><div class="pick-url">hapi.northstar.example · FHIR R4</div></div>
+          <div class="pick-right"><span class="chip warn" data-status="auth:expiring"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Expiring</span></div>
+        </div>
+      </div>
+      <div style="margin-top:10px"><button class="btn" type="button" data-dialog-open="dlg-env"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Add environment</button></div>
+      <div class="wrow" style="margin-top:18px">
+        <div class="wrow-left"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/></svg><div><div class="wrow-title">Scope this assessment <span class="opt">Optional</span></div><div class="wrow-desc">Choose paths and identities in scope.</div></div></div>
+        <button type="button" class="switch" role="switch" aria-checked="false" aria-label="Scope this assessment" ></button>
+      </div>
+      <div class="wrow">
+        <div class="wrow-left"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><div><div class="wrow-title">Request rate limit <span class="opt">Optional</span></div><div class="wrow-desc">Cap requests per second to the target.</div></div></div>
+        <button type="button" class="switch" role="switch" aria-checked="false" aria-label="Request rate limit" ></button>
+      </div>
+    </div>
+
+    <div class="wiz-panel" data-step-panel="2" hidden>
+      <h2 class="wiz-step-title">Environment &amp; source</h2>
+      <div class="auth-card">
+        <div class="auth-head"><span class="auth-id"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18Z"/></svg> Patient Portal (staging)</span><span class="chip neutral">FHIR R4</span></div>
+        <dl class="kv compact">
+          <dt>Base URL</dt><dd class="mono">https://portal.northstar.example/fhir</dd>
+          <dt>Pack</dt><dd class="mono">packs/portal-staging</dd>
+          <dt>Discovery</dt><dd>CapabilityStatement · SMART config · OpenAPI</dd>
+        </dl>
+      </div>
+      <div class="wrow" style="margin-top:16px;border-top:0">
+        <div class="wrow-left"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3Z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></svg><div><div class="wrow-title">Source upload</div><div class="wrow-desc">Required for Source Review only.</div></div></div>
+        <button class="btn btn-sm" type="button" data-toast="Source upload is off for Access Matrix"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4"/><path d="m7 9 5-5 5 5"/><path d="M4 20h16"/></svg> Upload</button>
+      </div>
+      <div class="wrow">
+        <div class="wrow-left"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><div><div class="wrow-title">Signed authorization</div><div class="wrow-desc">AUTH-2026-0142 · Dana Reyes · expires 31 Dec 2026</div></div></div>
+        <span class="chip success" data-status="auth:valid"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>Valid</span>
+      </div>
+    </div>
+
+    <div class="wiz-panel" data-step-panel="3" hidden>
+      <h2 class="wiz-step-title">Context</h2>
+      <div class="pick-list" style="border-top:0;margin-top:0">
+        <div class="pick-row"><span class="tile"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span><div><div class="pick-name">patient_a</div><div class="pick-url">patient · North clinic · password + TOTP</div></div><div class="pick-right"><span class="chip success" data-status="login:verified"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>Verified</span></div></div>
+        <div class="pick-row"><span class="tile"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span><div><div class="pick-name">patient_b</div><div class="pick-url">patient · North clinic · password + TOTP</div></div><div class="pick-right"><span class="chip success" data-status="login:verified"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>Verified</span></div></div>
+        <div class="pick-row"><span class="tile"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span><div><div class="pick-name">patient_c</div><div class="pick-url">patient · South clinic · password + TOTP</div></div><div class="pick-right"><span class="chip success" data-status="login:verified"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>Verified</span></div></div>
+        <div class="pick-row"><span class="tile"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span><div><div class="pick-name">clinician_north</div><div class="pick-url">clinician · North clinic · SAML</div></div><div class="pick-right"><span class="chip success" data-status="login:verified"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>Verified</span></div></div>
+        <div class="pick-row"><span class="tile"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 8.8-8.8"/><path d="m17 6 2.5 2.5"/><path d="m14.5 8.5 2.5 2.5"/></svg></span><div><div class="pick-name">app_a</div><div class="pick-url">connected app · on behalf of patient_a</div></div><div class="pick-right"><span class="chip success" data-status="login:verified"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>Verified</span></div></div>
+        <div class="pick-row"><span class="tile"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span><div><div class="pick-name">revoked</div><div class="pick-url">patient · North clinic · revoked by pack step</div></div><div class="pick-right"><span class="chip success" data-status="login:verified"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>Verified</span></div></div>
+      </div>
+      <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn btn-sm" type="button" data-toast="Test identity form"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Add identity</button>
+        <button class="btn btn-sm" type="button" data-toast="Login recheck passed">Recheck logins</button>
+      </div>
+      <div class="wrow" style="margin-top:16px">
+        <div class="wrow-left"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11v17H4.5A2.5 2.5 0 0 1 2 17.5v-12Z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13v17h6.5a2.5 2.5 0 0 0 2.5-2.5v-12Z"/><path d="M6 7h2M6 11h2M16 7h2M16 11h2"/></svg><div><div class="wrow-title">Policies &amp; knowledge</div><div class="wrow-desc">North clinic access rules · Patient compartment policy · Accepted risks Q4</div></div></div>
+        <span class="chip neutral">3 attached</span>
+      </div>
+      <div class="wrow">
+        <div class="wrow-left"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-14.9 4"/><path d="M4 12a8 8 0 0 1 14.9-4"/><path d="M19 4v4h-4"/><path d="M5 20v-4h4"/></svg><div><div class="wrow-title">Retest known findings</div><div class="wrow-desc">Replays 4 fixed findings after the run.</div></div></div>
+        <button type="button" class="switch" role="switch" aria-checked="true" aria-label="Retest known findings" ></button>
+      </div>
+      <div class="wrow" style="align-items:center">
+        <div class="wrow-left"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M12 8V5"/><circle cx="12" cy="4" r="1"/><path d="M9 13h.01M15 13h.01"/><path d="M9 17h6"/></svg><div><div class="wrow-title">Set up with your AI agent</div><div class="wrow-desc">Agent configures a draft. You review and launch.</div></div></div>
+        <button class="mcp-pill" type="button" data-copy-prompt><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> Copy MCP prompt</button>
+      </div>
+    </div>
+
+    <div class="wiz-panel" data-step-panel="4" hidden>
+      <h2 class="wiz-step-title">Review &amp; launch</h2>
+      <div class="auth-card">
+        <div class="auth-head">
+          <span class="auth-id"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg> Signed authorization · AUTH-2026-0142</span>
+          <span style="display:flex;gap:6px;flex-wrap:wrap"><span class="chip success" data-status="auth:valid"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>Valid</span><span class="chip success"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>Signature verified</span></span>
+        </div>
+        <div class="auth-facts">
+          <div class="auth-fact"><div class="af-label">Signer</div><div class="af-val">Dana Reyes · Security Lead</div></div>
+          <div class="auth-fact"><div class="af-label">Asset</div><div class="af-val">Patient Portal (staging)</div></div>
+          <div class="auth-fact"><div class="af-label">Target</div><div class="af-val mono">https://portal.northstar.example/fhir</div></div>
+          <div class="auth-fact"><div class="af-label">Scope</div><div class="af-val mono">/fhir/Patient/* · /fhir/Observation/*</div></div>
+          <div class="auth-fact"><div class="af-label">Expires</div><div class="af-val">31 Dec 2026 23:59 UTC</div></div>
+          <div class="auth-fact"><div class="af-label">Key</div><div class="af-val mono">ed25519:9f2c…a81d</div></div>
+        </div>
+      </div>
+      <div class="wrow" style="margin-top:14px">
+        <div class="wrow-left"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M9 11h6"/><path d="M9 15h6"/></svg><div><div class="wrow-title">Access Matrix checks</div><div class="wrow-desc">6 identities · 12 records · 384 checks · 4 retests</div></div></div>
+        <span class="chip neutral">42 checks</span>
+      </div>
+      <div class="wrow">
+        <div class="wrow-left"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><div class="wrow-title">Limits</div><div class="wrow-desc">45 minutes · $1.50 model budget · AI discovery optional</div></div></div>
+        <span class="chip neutral">On plan</span>
+      </div>
+      <p class="hint" style="margin-top:12px">Not a legal opinion. Not a HIPAA certification.</p>
+    </div>
+
+    <div class="wiz-foot">
+      <button class="btn btn-ghost" type="button" data-wizard-back disabled><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg> Back</button>
+      <div style="display:flex;gap:8px;align-items:center">
+        <button class="btn" type="button" data-wizard-next>Continue <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        <a class="btn btn-primary" href="live-assessment.html" data-wizard-launch hidden>Start assessment</a>
+      </div>
+    </div>
+  </div>
+
+  <nav class="step-rail" aria-label="Assessment steps">
+    <button class="step-btn" type="button" data-step="1" aria-current="step"><span class="step-num">1</span><span class="step-label">Targets</span></button>
+    <button class="step-btn" type="button" data-step="2"><span class="step-num">2</span><span class="step-label">Environment / Source</span></button>
+    <button class="step-btn" type="button" data-step="3"><span class="step-num">3</span><span class="step-label">Context</span></button>
+    <button class="step-btn" type="button" data-step="4"><span class="step-num">4</span><span class="step-label">Review &amp; Launch</span></button>
+  </nav>
+</div>
+
+<dialog class="dialog" id="dlg-env" aria-labelledby="dlg-env-title">
+  <div class="dialog-head"><h2 id="dlg-env-title">Add environment</h2><button class="icon-btn" type="button" data-dialog-close aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <form data-demo-form="Environment added">
+    <div class="dialog-body">
+      <div class="field"><label class="label" for="env-name">Name</label><input class="input" id="env-name" placeholder="Clinic portal staging"></div>
+      <div class="grid-2">
+        <div class="field"><label class="label" for="env-kind">Kind</label><span class="select-wrap full"><select class="select" id="env-kind"><option>FHIR R4</option><option>OpenAPI</option><option>Portal</option><option>Device</option></select><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></div>
+        <div class="field"><label class="label" for="env-url">Base URL</label><input class="input" id="env-url" placeholder="https://"></div>
+      </div>
+      <div class="field"><label class="label" for="env-scope">Scope</label><input class="input" id="env-scope" placeholder="/fhir/Patient/*"></div>
+      <div class="field"><label class="label" for="env-ids">Test identities</label><input class="input" id="env-ids" placeholder="patient_a, patient_b, clinician_north"></div>
+    </div>
+    <div class="dialog-foot"><button class="btn" type="button" data-dialog-close>Cancel</button><button class="btn btn-primary" type="submit">Add environment</button></div>
+  </form>
+</dialog>
+      </div>
+    </main>
+  </div>
+</div>
+<dialog class="palette" id="palette" aria-labelledby="palette-title">
+  <h2 id="palette-title" class="sr-only">Find</h2>
+  <div class="palette-input">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input type="text" placeholder="Search pages, findings, environments" aria-label="Search">
+    <span class="kbd">Esc</span>
+  </div>
+  <div class="palette-list">
+    <div class="palette-group">Actions</div>
+    <button class="palette-item" type="button" data-href="assessment-wizard.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>New assessment</span><span class="kbd">G N</span></button>
+    <button class="palette-item" type="button" data-href="vendor-network.html?dialog=request"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 8 0l2.8 2.7a2 2 0 1 1-2.8 2.8"/><path d="m2 14 4 4"/><path d="m4 12 4 4"/></svg><span>Request vendor authorization</span></button>
+    <button class="palette-item" type="button" data-href="knowledge.html?dialog=add-knowledge"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11v17H4.5A2.5 2.5 0 0 1 2 17.5v-12Z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13v17h6.5a2.5 2.5 0 0 0 2.5-2.5v-12Z"/><path d="M6 7h2M6 11h2M16 7h2M16 11h2"/></svg><span>Add knowledge</span></button>
+    <div class="palette-group">Pages</div>
+    <button class="palette-item" type="button" data-href="home.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-7h6v7"/></svg><span>Home</span><span class="kbd">G H</span></button>
+    <button class="palette-item" type="button" data-href="dashboard.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Dashboard</span><span class="kbd">G O</span></button>
+    <button class="palette-item" type="button" data-href="findings.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span>Findings</span><span class="kbd">G I</span></button>
+    <button class="palette-item" type="button" data-href="vendor-network.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 8 0l2.8 2.7a2 2 0 1 1-2.8 2.8"/><path d="m2 14 4 4"/><path d="m4 12 4 4"/></svg><span>Vendor Network</span><span class="kbd">G V</span></button>
+    <button class="palette-item" type="button" data-href="knowledge.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11v17H4.5A2.5 2.5 0 0 1 2 17.5v-12Z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13v17h6.5a2.5 2.5 0 0 0 2.5-2.5v-12Z"/><path d="M6 7h2M6 11h2M16 7h2M16 11h2"/></svg><span>Knowledge</span><span class="kbd">G K</span></button>
+    <button class="palette-item" type="button" data-href="api-access.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 8.8-8.8"/><path d="m17 6 2.5 2.5"/><path d="m14.5 8.5 2.5 2.5"/></svg><span>API Access</span><span class="kbd">G Y</span></button>
+    <button class="palette-item" type="button" data-href="trust-page.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg><span>Trust page</span></button>
+    <button class="palette-item" type="button" data-href="settings.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.2 2h-.4a2 2 0 0 0-2 2v.2a2 2 0 0 1-1 1.7l-.4.3a2 2 0 0 1-2 0l-.2-.1a2 2 0 0 0-2.7.7l-.2.4a2 2 0 0 0 .7 2.7l.2.1a2 2 0 0 1 1 1.7v.5a2 2 0 0 1-1 1.7l-.2.1a2 2 0 0 0-.7 2.7l.2.4a2 2 0 0 0 2.7.7l.2-.1a2 2 0 0 1 2 0l.4.3a2 2 0 0 1 1 1.7V20a2 2 0 0 0 2 2h.4a2 2 0 0 0 2-2v-.2a2 2 0 0 1 1-1.7l.4-.3a2 2 0 0 1 2 0l.2.1a2 2 0 0 0 2.7-.7l.2-.4a2 2 0 0 0-.7-2.7l-.2-.1a2 2 0 0 1-1-1.7v-.5a2 2 0 0 1 1-1.7l.2-.1a2 2 0 0 0 .7-2.7l-.2-.4a2 2 0 0 0-2.7-.7l-.2.1a2 2 0 0 1-2 0l-.4-.3a2 2 0 0 1-1-1.7V4a2 2 0 0 0-2-2Z"/><circle cx="12" cy="12" r="3"/></svg><span>Settings</span><span class="kbd">G ,</span></button>
+    <div class="palette-group">Environments &amp; assets</div>
+    <button class="palette-item" type="button" data-href="live-assessment.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18Z"/></svg><span>Patient Portal (staging)</span><span class="kbd">FHIR R4</span></button>
+    <button class="palette-item" type="button" data-href="finding-detail.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18Z"/></svg><span>OpenEMR 8.0.0.3 (staging)</span><span class="kbd">FHIR R4</span></button>
+    <div class="palette-group">Findings</div>
+    <button class="palette-item" type="button" data-href="finding-detail.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span>F-1038 · Patient B record readable by patient A</span></button>
+    <button class="palette-item" type="button" data-href="finding-detail.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span>F-1041 · Patient A reads Patient C record via $everything</span></button>
+  </div>
+  <div class="palette-foot"><span><span class="kbd">↑</span><span class="kbd">↓</span> Move</span><span><span class="kbd">↵</span> Open</span><span><span class="kbd">Esc</span> Close</span></div>
+</dialog>
+<div class="toast-region" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

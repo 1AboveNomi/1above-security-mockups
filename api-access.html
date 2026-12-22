@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>API Access · 1Above Security</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="app">
+  <button class="nav-scrim" type="button" data-nav-scrim hidden aria-label="Close navigation"></button>
+  <aside class="sidebar" id="sidebar" aria-label="Sidebar">
+  <button class="workspace" type="button" data-toast="Workspace switcher" aria-haspopup="menu">
+    <span class="ws-mark" aria-hidden="true">1A</span>
+    <span class="ws-name">Northstar Health</span>
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg>
+  </button>
+  <button class="find-btn" type="button" data-open-palette aria-label="Find, Command K">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Find</span><span class="kbd" aria-hidden="true">⌘K</span>
+  </button>
+  <nav class="nav" aria-label="Main">
+    <a class="nav-item" href="home.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-7h6v7"/></svg><span>Home</span></a>
+<a class="nav-item" href="dashboard.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Dashboard</span></a>
+<a class="nav-item" href="assessment-wizard.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M9 11h6"/><path d="M9 15h6"/></svg><span>Assessments</span></a>
+<a class="nav-item" href="findings.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span>Findings</span><span class="nav-badge" aria-label="3 open findings">3</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M6 8.5v7"/><path d="M18 15.5V11a3 3 0 0 0-3-3h-2.5"/><path d="m14 5.5-2.5 2.5L14 10.5"/></svg><span>Continuous</span></a>
+<a class="nav-item" href="supply-chain.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4 7.5 8 4.5 8-4.5"/><path d="M12 12v9"/></svg><span>Supply Chain</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></svg><span>Containers</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 0 0-7.1 7.1l1.7 1.7L12 21l7.1-6.6 1.7-1.7a5 5 0 0 0 0-7.1Z"/><path d="M3.5 12h4l1.5-3 2.5 6 2-4 1.5 1h5.5"/></svg><span>Devices</span></a>
+    <div class="nav-sep" role="separator"></div>
+    <a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg><span>Environments & Assets</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6Z"/></svg><span>Repositories</span></a>
+<a class="nav-item" href="vendor-network.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 8 0l2.8 2.7a2 2 0 1 1-2.8 2.8"/><path d="m2 14 4 4"/><path d="m4 12 4 4"/></svg><span>Vendor Network</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.07 4.93A10 10 0 0 0 6.99 3.34"/><path d="M2.29 9.62a10 10 0 1 0 19.02-1.27"/><path d="M16.24 7.76a6 6 0 1 0-8.01 8.91"/><circle cx="12" cy="12" r="2"/><path d="m13.41 10.59 5.66-5.66"/></svg><span>Discovery</span></a>
+<a class="nav-item" href="knowledge.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11v17H4.5A2.5 2.5 0 0 1 2 17.5v-12Z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13v17h6.5a2.5 2.5 0 0 0 2.5-2.5v-12Z"/><path d="M6 7h2M6 11h2M16 7h2M16 11h2"/></svg><span>Knowledge</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-4"/><path d="M9 7V2"/><path d="M15 7V2"/><path d="M6 7h12v4a6 6 0 0 1-12 0V7Z"/></svg><span>Integrations</span></a>
+<a class="nav-item" href="api-access.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 8.8-8.8"/><path d="m17 6 2.5 2.5"/><path d="m14.5 8.5 2.5 2.5"/></svg><span>API</span></a>
+  </nav>
+  <div class="nav-bottom">
+    <a class="nav-item" href="settings.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.2 2h-.4a2 2 0 0 0-2 2v.2a2 2 0 0 1-1 1.7l-.4.3a2 2 0 0 1-2 0l-.2-.1a2 2 0 0 0-2.7.7l-.2.4a2 2 0 0 0 .7 2.7l.2.1a2 2 0 0 1 1 1.7v.5a2 2 0 0 1-1 1.7l-.2.1a2 2 0 0 0-.7 2.7l.2.4a2 2 0 0 0 2.7.7l.2-.1a2 2 0 0 1 2 0l.4.3a2 2 0 0 1 1 1.7V20a2 2 0 0 0 2 2h.4a2 2 0 0 0 2-2v-.2a2 2 0 0 1 1-1.7l.4-.3a2 2 0 0 1 2 0l.2.1a2 2 0 0 0 2.7-.7l.2-.4a2 2 0 0 0-.7-2.7l-.2-.1a2 2 0 0 1-1-1.7v-.5a2 2 0 0 1 1-1.7l.2-.1a2 2 0 0 0 .7-2.7l-.2-.4a2 2 0 0 0-2.7-.7l-.2.1a2 2 0 0 1-2 0l-.4-.3a2 2 0 0 1-1-1.7V4a2 2 0 0 0-2-2Z"/><circle cx="12" cy="12" r="3"/></svg><span>Settings</span></a>
+    <div class="account">
+      <span class="avatar" aria-hidden="true">DR</span>
+      <span>
+        <span class="acc-name" style="display:block">Dana Reyes</span>
+        <span class="acc-mail" style="display:block">dana@northstar.example</span>
+      </span>
+    </div>
+  </div>
+</aside>
+  <div class="main-wrap">
+    <header class="mobile-bar">
+      <button class="icon-btn" type="button" data-nav-toggle aria-label="Menu" aria-expanded="false" aria-controls="sidebar"><svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      <span class="ws-mark" aria-hidden="true">1A</span>
+      <span class="ws-name">Northstar Health</span>
+      <span class="avatar" aria-hidden="true">DR</span>
+    </header>
+    <main class="main" id="content" tabindex="-1">
+      <div class="page">
+
+<div class="page-head">
+  <h1>API Access</h1>
+  <div class="head-actions">
+    <button class="btn" type="button" data-toast="API docs · /api/v1/openapi.json">API docs <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></button>
+  </div>
+</div>
+
+<div class="tabs" role="tablist" aria-label="API access">
+  <button class="tab" type="button" role="tab" aria-selected="true" data-tab-group="api" data-tab="tokens"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 8.8-8.8"/><path d="m17 6 2.5 2.5"/><path d="m14.5 8.5 2.5 2.5"/></svg> Tokens</button>
+  <button class="tab" type="button" role="tab" aria-selected="false" data-tab-group="api" data-tab="webhooks"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 16.98h-5.99c-1.1 0-1.95.94-2.48 1.9A4 4 0 0 1 2 17c.01-.7.2-1.4.57-2"/><path d="m6 17 3.13-5.78c.53-.97.1-2.18-.5-3.1a4 4 0 1 1 6.89-4.06"/><path d="m12 6 3.13 5.73C15.66 12.7 16.9 13 18 13a4 4 0 0 1 0 8"/></svg> Webhooks</button>
+  <button class="tab" type="button" role="tab" aria-selected="false" data-tab-group="api" data-tab="mcp"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-4"/><path d="M9 7V2"/><path d="M15 7V2"/><path d="M6 7h12v4a6 6 0 0 1-12 0V7Z"/></svg> MCP</button>
+</div>
+
+<div data-panel-group="api" data-panel="tokens" class="tab-panel">
+  <div class="toolbar">
+    <span class="select-wrap"><select class="select" aria-label="Token type"><option value="" selected>All types</option><option value="service">Service</option><option value="personal">Personal</option></select><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+    <span class="spacer"></span>
+    <button class="btn btn-primary" type="button" data-dialog-open="dlg-token"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> New token</button>
+  </div>
+  <div class="table-wrap table-scroll">
+    <table class="table">
+      <caption class="sr-only">API tokens</caption>
+      <thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Scopes</th><th scope="col">Status</th><th scope="col">Last used</th><th scope="col" class="num"><span class="sr-only">Actions</span></th></tr></thead>
+      <tbody><tr>
+  <td><div class="cell-main"><span class="type-ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 8.8-8.8"/><path d="m17 6 2.5 2.5"/><path d="m14.5 8.5 2.5 2.5"/></svg></span><span class="mono" style="font-size:12.5px;color:var(--text)">ci-remediation-runner</span></div></td>
+  <td>Service</td>
+  <td class="muted">10 scopes</td>
+  <td><span class="chip success" data-status="token:enabled"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>Enabled</span></td>
+  <td class="muted nowrap">12 min ago</td>
+  <td class="num"><button class="icon-btn" type="button" aria-label="Actions for ci-remediation-runner" data-toast="Token actions"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg></button></td>
+</tr><tr>
+  <td><div class="cell-main"><span class="type-ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 8.8-8.8"/><path d="m17 6 2.5 2.5"/><path d="m14.5 8.5 2.5 2.5"/></svg></span><span class="mono" style="font-size:12.5px;color:var(--text)">github-actions-continuous</span></div></td>
+  <td>Service</td>
+  <td class="muted">6 scopes</td>
+  <td><span class="chip success" data-status="token:enabled"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>Enabled</span></td>
+  <td class="muted nowrap">1h ago</td>
+  <td class="num"><button class="icon-btn" type="button" aria-label="Actions for github-actions-continuous" data-toast="Token actions"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg></button></td>
+</tr><tr>
+  <td><div class="cell-main"><span class="type-ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 8.8-8.8"/><path d="m17 6 2.5 2.5"/><path d="m14.5 8.5 2.5 2.5"/></svg></span><span class="mono" style="font-size:12.5px;color:var(--text)">dana-cli</span></div></td>
+  <td>Personal</td>
+  <td class="muted">12 scopes</td>
+  <td><span class="chip success" data-status="token:enabled"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>Enabled</span></td>
+  <td class="muted nowrap">2d ago</td>
+  <td class="num"><button class="icon-btn" type="button" aria-label="Actions for dana-cli" data-toast="Token actions"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg></button></td>
+</tr></tbody>
+    </table>
+  </div>
+</div>
+
+<div data-panel-group="api" data-panel="webhooks" class="tab-panel" hidden>
+  <div class="toolbar">
+    <span class="spacer"></span>
+    <button class="btn btn-primary" type="button" data-dialog-open="dlg-webhook"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> New webhook</button>
+  </div>
+  <div class="table-wrap table-scroll">
+    <table class="table">
+      <caption class="sr-only">Webhook endpoints</caption>
+      <thead><tr><th scope="col">Endpoint</th><th scope="col">Events</th><th scope="col">Health</th><th scope="col">Last delivery</th><th scope="col" class="num"><span class="sr-only">Actions</span></th></tr></thead>
+      <tbody>
+        <tr><td><span class="mono" style="font-size:12.5px;color:var(--text)">https://hooks.northstar.example/1above</span></td><td>6 events</td><td><span class="chip success" data-status="webhook:healthy"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>Healthy</span></td><td class="muted nowrap"><span class="code-ok">200</span> · 2 min ago</td><td class="num"><button class="icon-btn" type="button" aria-label="Actions for hooks endpoint" data-toast="Webhook actions"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg></button></td></tr>
+        <tr><td><span class="mono" style="font-size:12.5px;color:var(--text)">https://siem.northstar.example/ingest</span></td><td>4 events</td><td><span class="chip danger" data-status="webhook:failing"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></svg>Failing</span></td><td class="muted nowrap"><span class="code-err">503</span> · 14 min ago</td><td class="num"><button class="btn btn-sm" type="button" data-toast="Delivery queued">Resend</button></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h3 class="card-title" style="margin:20px 0 8px">Deliveries</h3>
+  <div class="table-wrap table-scroll">
+    <table class="table">
+      <caption class="sr-only">Recent webhook deliveries</caption>
+      <thead><tr><th scope="col">Event</th><th scope="col">Endpoint</th><th scope="col" class="num">Attempt</th><th scope="col">Response</th><th scope="col">Time</th><th scope="col" class="num"><span class="sr-only">Actions</span></th></tr></thead>
+      <tbody>
+        <tr><td class="mono">finding.confirmed</td><td class="muted">hooks.northstar.example</td><td class="num num-val">1</td><td><span class="code-ok">200</span></td><td class="muted nowrap">09:31 UTC</td><td class="num"><button class="btn btn-sm btn-ghost" type="button" data-toast="Delivery queued">Resend</button></td></tr>
+        <tr><td class="mono">report.generated</td><td class="muted">hooks.northstar.example</td><td class="num num-val">1</td><td><span class="code-ok">200</span></td><td class="muted nowrap">08:54 UTC</td><td class="num"><button class="btn btn-sm btn-ghost" type="button" data-toast="Delivery queued">Resend</button></td></tr>
+        <tr><td class="mono">assessment.completed</td><td class="muted">siem.northstar.example</td><td class="num num-val">3</td><td><span class="code-err">503</span></td><td class="muted nowrap">09:12 UTC</td><td class="num"><button class="btn btn-sm" type="button" data-toast="Delivery queued">Resend</button></td></tr>
+        <tr><td class="mono">webhook.test</td><td class="muted">hooks.northstar.example</td><td class="num num-val">1</td><td><span class="code-ok">200</span></td><td class="muted nowrap">08:02 UTC</td><td class="num"><button class="btn btn-sm btn-ghost" type="button" data-toast="Delivery queued">Resend</button></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div data-panel-group="api" data-panel="mcp" class="tab-panel" hidden>
+  <div style="display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px">
+    <span class="chip neutral"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg> OAuth 2.1 sign-in</span>
+    <span class="chip neutral"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg> Runs as your role</span>
+    <span class="chip neutral"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg> Agent configures a draft, you launch</span>
+  </div>
+  <section class="card" aria-label="MCP endpoints">
+    <div class="url-row">
+      <span class="url-label">Server URL</span>
+      <span class="url-value">https://app.1above.security/mcp</span>
+      <button class="btn btn-sm" type="button" data-copy="https://app.1above.security/mcp"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> Copy</button>
+    </div>
+    <div class="url-row">
+      <span class="url-label">Core profile URL</span>
+      <span class="url-value">https://app.1above.security/mcp?profile=core</span>
+      <button class="btn btn-sm" type="button" data-copy="https://app.1above.security/mcp?profile=core"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> Copy</button>
+    </div>
+  </section>
+  <h3 class="card-title" style="margin:18px 0 0">Clients</h3>
+  <div class="client-grid">
+    <div class="client-card"><span class="tile" aria-hidden="true">C</span><div><div class="client-name">Claude</div><div class="client-meta">OAuth sign-in</div></div><button class="btn btn-sm" type="button" data-toast="Opening OAuth sign-in">Connect</button></div>
+    <div class="client-card"><span class="tile" aria-hidden="true">CC</span><div><div class="client-name">Claude Code</div><div class="client-meta">Server URL · OAuth</div></div><button class="btn btn-sm" type="button" data-toast="MCP config copied"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> Copy config</button></div>
+    <div class="client-card"><span class="tile" aria-hidden="true">CG</span><div><div class="client-name">ChatGPT</div><div class="client-meta">OAuth sign-in</div></div><button class="btn btn-sm" type="button" data-toast="Opening OAuth sign-in">Connect</button></div>
+    <div class="client-card"><span class="tile" aria-hidden="true">CU</span><div><div class="client-name">Cursor</div><div class="client-meta">OAuth sign-in</div></div><button class="btn btn-sm" type="button" data-toast="Opening OAuth sign-in">Connect</button></div>
+  </div>
+</div>
+
+<dialog class="dialog wide" id="dlg-token" aria-labelledby="dlg-token-title" data-scope-root>
+  <div class="dialog-head"><h2 id="dlg-token-title">New token</h2><button class="icon-btn" type="button" data-dialog-close aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div data-token-form>
+    <div class="dialog-body">
+      <div class="field"><label class="label" for="tok-name">Name</label><input class="input" id="tok-name" value="ci-remediation-runner"></div>
+      <div class="grid-2">
+        <div class="field"><label class="label" for="tok-type">Type</label><span class="select-wrap full"><select class="select" id="tok-type"><option>Personal token</option><option selected>Service token</option></select><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></div>
+        <div class="field"><label class="label" for="tok-exp">Expiration</label><span class="select-wrap full"><select class="select" id="tok-exp"><option>30 days</option><option selected>90 days</option><option>1 year</option></select><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></div>
+      </div>
+      <div class="scope-head">
+        <span class="sh-title">Scopes <span class="sh-count" data-scope-count>10 of 24 selected</span></span>
+        <div class="seg"><button type="button" data-scope-set="defaults">Defaults</button><button type="button" data-scope-set="all">All</button><button type="button" data-scope-set="none">None</button></div>
+      </div>
+      <div class="scope-groups"><div class="scope-group"><div class="scope-group-name">Assessments</div><div class="scope-list"><label class="check inline"><input type="checkbox" class="scope-check" data-default="1" checked><span>Read</span></label><label class="check inline"><input type="checkbox" class="scope-check" data-default="1" checked><span>Write</span></label><label class="check inline"><input type="checkbox" class="scope-check" data-default="0"><span>Launch</span></label></div></div><div class="scope-group"><div class="scope-group-name">Findings</div><div class="scope-list"><label class="check inline"><input type="checkbox" class="scope-check" data-default="1" checked><span>Read</span></label><label class="check inline"><input type="checkbox" class="scope-check" data-default="1" checked><span>Write</span></label><label class="check inline"><input type="checkbox" class="scope-check" data-default="1" checked><span>Retest</span></label></div></div><div class="scope-group"><div class="scope-group-name">Reports</div><div class="scope-list"><label class="check inline"><input type="checkbox" class="scope-check" data-default="1" checked><span>Read</span></label><label class="check inline"><input type="checkbox" class="scope-check" data-default="0"><span>Write</span></label><label class="check inline"><input type="checkbox" class="scope-check" data-default="0"><span>Download</span></label></div></div><div class="scope-group"><div class="scope-group-name">Environments & assets</div><div class="scope-list"><label class="check inline"><input type="checkbox" class="scope-check" data-default="1" checked><span>Read</span></label><label class="check inline"><input type="checkbox" class="scope-check" data-default="0"><span>Write</span></label><label class="check inline"><input type="checkbox" class="scope-check" data-default="0"><span>Launch</span></label></div></div><div class="scope-group"><div class="scope-group-name">Authorizations</div><div class="scope-list"><label class="check inline"><input type="checkbox" class="scope-check" data-default="1" checked><span>Read</span></label><label class="check inline"><input type="checkbox" class="scope-check" data-default="0"><span>Write</span></label><label class="check inline"><input type="checkbox" class="scope-check" data-default="0"><span>Revoke</span></label></div></div><div class="scope-group"><div class="scope-group-name">Knowledge</div><div class="scope-list"><label class="check inline"><input type="checkbox" class="scope-check" data-default="1" checked><span>Read</span></label><label class="check inline"><input type="checkbox" class="scope-check" data-default="0"><span>Write</span></label><label class="check inline"><input type="checkbox" class="scope-check" data-default="0"><span>Sources</span></label></div></div><div class="scope-group"><div class="scope-group-name">Vendor Network</div><div class="scope-list"><label class="check inline"><input type="checkbox" class="scope-check" data-default="0"><span>Read</span></label><label class="check inline"><input type="checkbox" class="scope-check" data-default="0"><span>Request</span></label><label class="check inline"><input type="checkbox" class="scope-check" data-default="0"><span>Approve</span></label></div></div><div class="scope-group"><div class="scope-group-name">Webhooks</div><div class="scope-list"><label class="check inline"><input type="checkbox" class="scope-check" data-default="1" checked><span>Read</span></label><label class="check inline"><input type="checkbox" class="scope-check" data-default="0"><span>Write</span></label><label class="check inline"><input type="checkbox" class="scope-check" data-default="0"><span>Test</span></label></div></div></div>
+    </div>
+  </div>
+  <div class="dialog-body" data-token-secret hidden>
+    <div class="secret-box">
+      <div class="field" data-copy-scope>
+        <label class="label" for="tok-secret">Token secret</label>
+        <div class="secret-value"><input class="input" id="tok-secret" readonly value="abv_live_9f2c41d8a7e64b90c3f1"><button class="btn" type="button" data-copy="abv_live_9f2c41d8a7e64b90c3f1"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> Copy</button></div>
+        <div class="hint">Copy this token now. It will not be shown again.</div>
+      </div>
+    </div>
+  </div>
+  <div class="dialog-foot" data-token-foot>
+    <button class="btn" type="button" data-dialog-close>Cancel</button>
+    <button class="btn btn-primary" type="button" data-create-token>Create token</button>
+    <button class="btn btn-primary" type="button" data-token-done hidden>Done</button>
+  </div>
+</dialog>
+
+<dialog class="dialog" id="dlg-webhook" aria-labelledby="dlg-webhook-title">
+  <div class="dialog-head"><h2 id="dlg-webhook-title">New webhook</h2><button class="icon-btn" type="button" data-dialog-close aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <form data-demo-form="Webhook created">
+    <div class="dialog-body">
+      <div class="field"><label class="label" for="wh-url">Endpoint URL</label><input class="input" id="wh-url" type="url" placeholder="https://hooks.northstar.example/1above"></div>
+      <div class="label" style="margin-bottom:7px">Events</div>
+      <div class="event-grid"><label class="event-item"><input type="checkbox"><span><span class="ev-code">assessment.created</span><span class="ev-desc" style="display:block">Assessment created</span></span></label><label class="event-item"><input type="checkbox" checked><span><span class="ev-code">assessment.completed</span><span class="ev-desc" style="display:block">Assessment completed</span></span></label><label class="event-item"><input type="checkbox"><span><span class="ev-code">assessment.failed</span><span class="ev-desc" style="display:block">Assessment failed</span></span></label><label class="event-item"><input type="checkbox"><span><span class="ev-code">assessment.cancelled</span><span class="ev-desc" style="display:block">Assessment cancelled</span></span></label><label class="event-item"><input type="checkbox" checked><span><span class="ev-code">finding.confirmed</span><span class="ev-desc" style="display:block">Finding confirmed</span></span></label><label class="event-item"><input type="checkbox"><span><span class="ev-code">finding.updated</span><span class="ev-desc" style="display:block">Finding status changed</span></span></label><label class="event-item"><input type="checkbox"><span><span class="ev-code">finding.retest_passed</span><span class="ev-desc" style="display:block">Retest passed</span></span></label><label class="event-item"><input type="checkbox" checked><span><span class="ev-code">report.generated</span><span class="ev-desc" style="display:block">Report generated</span></span></label><label class="event-item"><input type="checkbox"><span><span class="ev-code">vendor.authorization_requested</span><span class="ev-desc" style="display:block">Vendor request sent</span></span></label><label class="event-item"><input type="checkbox"><span><span class="ev-code">vendor.authorization_approved</span><span class="ev-desc" style="display:block">Vendor approved</span></span></label><label class="event-item"><input type="checkbox" checked><span><span class="ev-code">webhook.test</span><span class="ev-desc" style="display:block">Test delivery</span></span></label></div>
+    </div>
+    <div class="dialog-foot"><button class="btn" type="button" data-dialog-close>Cancel</button><button class="btn btn-primary" type="submit">Create webhook</button></div>
+  </form>
+</dialog>
+      </div>
+    </main>
+  </div>
+</div>
+<dialog class="palette" id="palette" aria-labelledby="palette-title">
+  <h2 id="palette-title" class="sr-only">Find</h2>
+  <div class="palette-input">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input type="text" placeholder="Search pages, findings, environments" aria-label="Search">
+    <span class="kbd">Esc</span>
+  </div>
+  <div class="palette-list">
+    <div class="palette-group">Actions</div>
+    <button class="palette-item" type="button" data-href="assessment-wizard.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>New assessment</span><span class="kbd">G N</span></button>
+    <button class="palette-item" type="button" data-href="vendor-network.html?dialog=request"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 8 0l2.8 2.7a2 2 0 1 1-2.8 2.8"/><path d="m2 14 4 4"/><path d="m4 12 4 4"/></svg><span>Request vendor authorization</span></button>
+    <button class="palette-item" type="button" data-href="knowledge.html?dialog=add-knowledge"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11v17H4.5A2.5 2.5 0 0 1 2 17.5v-12Z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13v17h6.5a2.5 2.5 0 0 0 2.5-2.5v-12Z"/><path d="M6 7h2M6 11h2M16 7h2M16 11h2"/></svg><span>Add knowledge</span></button>
+    <div class="palette-group">Pages</div>
+    <button class="palette-item" type="button" data-href="home.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-7h6v7"/></svg><span>Home</span><span class="kbd">G H</span></button>
+    <button class="palette-item" type="button" data-href="dashboard.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Dashboard</span><span class="kbd">G O</span></button>
+    <button class="palette-item" type="button" data-href="findings.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span>Findings</span><span class="kbd">G I</span></button>
+    <button class="palette-item" type="button" data-href="vendor-network.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 8 0l2.8 2.7a2 2 0 1 1-2.8 2.8"/><path d="m2 14 4 4"/><path d="m4 12 4 4"/></svg><span>Vendor Network</span><span class="kbd">G V</span></button>
+    <button class="palette-item" type="button" data-href="knowledge.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11v17H4.5A2.5 2.5 0 0 1 2 17.5v-12Z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13v17h6.5a2.5 2.5 0 0 0 2.5-2.5v-12Z"/><path d="M6 7h2M6 11h2M16 7h2M16 11h2"/></svg><span>Knowledge</span><span class="kbd">G K</span></button>
+    <button class="palette-item" type="button" data-href="api-access.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 8.8-8.8"/><path d="m17 6 2.5 2.5"/><path d="m14.5 8.5 2.5 2.5"/></svg><span>API Access</span><span class="kbd">G Y</span></button>
+    <button class="palette-item" type="button" data-href="trust-page.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg><span>Trust page</span></button>
+    <button class="palette-item" type="button" data-href="settings.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.2 2h-.4a2 2 0 0 0-2 2v.2a2 2 0 0 1-1 1.7l-.4.3a2 2 0 0 1-2 0l-.2-.1a2 2 0 0 0-2.7.7l-.2.4a2 2 0 0 0 .7 2.7l.2.1a2 2 0 0 1 1 1.7v.5a2 2 0 0 1-1 1.7l-.2.1a2 2 0 0 0-.7 2.7l.2.4a2 2 0 0 0 2.7.7l.2-.1a2 2 0 0 1 2 0l.4.3a2 2 0 0 1 1 1.7V20a2 2 0 0 0 2 2h.4a2 2 0 0 0 2-2v-.2a2 2 0 0 1 1-1.7l.4-.3a2 2 0 0 1 2 0l.2.1a2 2 0 0 0 2.7-.7l.2-.4a2 2 0 0 0-.7-2.7l-.2-.1a2 2 0 0 1-1-1.7v-.5a2 2 0 0 1 1-1.7l.2-.1a2 2 0 0 0 .7-2.7l-.2-.4a2 2 0 0 0-2.7-.7l-.2.1a2 2 0 0 1-2 0l-.4-.3a2 2 0 0 1-1-1.7V4a2 2 0 0 0-2-2Z"/><circle cx="12" cy="12" r="3"/></svg><span>Settings</span><span class="kbd">G ,</span></button>
+    <div class="palette-group">Environments &amp; assets</div>
+    <button class="palette-item" type="button" data-href="live-assessment.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18Z"/></svg><span>Patient Portal (staging)</span><span class="kbd">FHIR R4</span></button>
+    <button class="palette-item" type="button" data-href="finding-detail.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18Z"/></svg><span>OpenEMR 8.0.0.3 (staging)</span><span class="kbd">FHIR R4</span></button>
+    <div class="palette-group">Findings</div>
+    <button class="palette-item" type="button" data-href="finding-detail.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span>F-1038 · Patient B record readable by patient A</span></button>
+    <button class="palette-item" type="button" data-href="finding-detail.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span>F-1041 · Patient A reads Patient C record via $everything</span></button>
+  </div>
+  <div class="palette-foot"><span><span class="kbd">↑</span><span class="kbd">↓</span> Move</span><span><span class="kbd">↵</span> Open</span><span><span class="kbd">Esc</span> Close</span></div>
+</dialog>
+<div class="toast-region" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

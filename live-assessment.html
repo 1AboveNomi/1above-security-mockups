@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live assessment · 1Above Security</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="app">
+  <button class="nav-scrim" type="button" data-nav-scrim hidden aria-label="Close navigation"></button>
+  <aside class="sidebar" id="sidebar" aria-label="Sidebar">
+  <button class="workspace" type="button" data-toast="Workspace switcher" aria-haspopup="menu">
+    <span class="ws-mark" aria-hidden="true">1A</span>
+    <span class="ws-name">Northstar Health</span>
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg>
+  </button>
+  <button class="find-btn" type="button" data-open-palette aria-label="Find, Command K">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Find</span><span class="kbd" aria-hidden="true">⌘K</span>
+  </button>
+  <nav class="nav" aria-label="Main">
+    <a class="nav-item" href="home.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-7h6v7"/></svg><span>Home</span></a>
+<a class="nav-item" href="dashboard.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Dashboard</span></a>
+<a class="nav-item" href="assessment-wizard.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M9 11h6"/><path d="M9 15h6"/></svg><span>Assessments</span></a>
+<a class="nav-item" href="findings.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span>Findings</span><span class="nav-badge" aria-label="3 open findings">3</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M6 8.5v7"/><path d="M18 15.5V11a3 3 0 0 0-3-3h-2.5"/><path d="m14 5.5-2.5 2.5L14 10.5"/></svg><span>Continuous</span></a>
+<a class="nav-item" href="supply-chain.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4 7.5 8 4.5 8-4.5"/><path d="M12 12v9"/></svg><span>Supply Chain</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></svg><span>Containers</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 0 0-7.1 7.1l1.7 1.7L12 21l7.1-6.6 1.7-1.7a5 5 0 0 0 0-7.1Z"/><path d="M3.5 12h4l1.5-3 2.5 6 2-4 1.5 1h5.5"/></svg><span>Devices</span></a>
+    <div class="nav-sep" role="separator"></div>
+    <a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg><span>Environments & Assets</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6Z"/></svg><span>Repositories</span></a>
+<a class="nav-item" href="vendor-network.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 8 0l2.8 2.7a2 2 0 1 1-2.8 2.8"/><path d="m2 14 4 4"/><path d="m4 12 4 4"/></svg><span>Vendor Network</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.07 4.93A10 10 0 0 0 6.99 3.34"/><path d="M2.29 9.62a10 10 0 1 0 19.02-1.27"/><path d="M16.24 7.76a6 6 0 1 0-8.01 8.91"/><circle cx="12" cy="12" r="2"/><path d="m13.41 10.59 5.66-5.66"/></svg><span>Discovery</span></a>
+<a class="nav-item" href="knowledge.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11v17H4.5A2.5 2.5 0 0 1 2 17.5v-12Z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13v17h6.5a2.5 2.5 0 0 0 2.5-2.5v-12Z"/><path d="M6 7h2M6 11h2M16 7h2M16 11h2"/></svg><span>Knowledge</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-4"/><path d="M9 7V2"/><path d="M15 7V2"/><path d="M6 7h12v4a6 6 0 0 1-12 0V7Z"/></svg><span>Integrations</span></a>
+<a class="nav-item" href="api-access.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 8.8-8.8"/><path d="m17 6 2.5 2.5"/><path d="m14.5 8.5 2.5 2.5"/></svg><span>API</span></a>
+  </nav>
+  <div class="nav-bottom">
+    <a class="nav-item" href="settings.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.2 2h-.4a2 2 0 0 0-2 2v.2a2 2 0 0 1-1 1.7l-.4.3a2 2 0 0 1-2 0l-.2-.1a2 2 0 0 0-2.7.7l-.2.4a2 2 0 0 0 .7 2.7l.2.1a2 2 0 0 1 1 1.7v.5a2 2 0 0 1-1 1.7l-.2.1a2 2 0 0 0-.7 2.7l.2.4a2 2 0 0 0 2.7.7l.2-.1a2 2 0 0 1 2 0l.4.3a2 2 0 0 1 1 1.7V20a2 2 0 0 0 2 2h.4a2 2 0 0 0 2-2v-.2a2 2 0 0 1 1-1.7l.4-.3a2 2 0 0 1 2 0l.2.1a2 2 0 0 0 2.7-.7l.2-.4a2 2 0 0 0-.7-2.7l-.2-.1a2 2 0 0 1-1-1.7v-.5a2 2 0 0 1 1-1.7l.2-.1a2 2 0 0 0 .7-2.7l-.2-.4a2 2 0 0 0-2.7-.7l-.2.1a2 2 0 0 1-2 0l-.4-.3a2 2 0 0 1-1-1.7V4a2 2 0 0 0-2-2Z"/><circle cx="12" cy="12" r="3"/></svg><span>Settings</span></a>
+    <div class="account">
+      <span class="avatar" aria-hidden="true">DR</span>
+      <span>
+        <span class="acc-name" style="display:block">Dana Reyes</span>
+        <span class="acc-mail" style="display:block">dana@northstar.example</span>
+      </span>
+    </div>
+  </div>
+</aside>
+  <div class="main-wrap">
+    <header class="mobile-bar">
+      <button class="icon-btn" type="button" data-nav-toggle aria-label="Menu" aria-expanded="false" aria-controls="sidebar"><svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      <span class="ws-mark" aria-hidden="true">1A</span>
+      <span class="ws-name">Northstar Health</span>
+      <span class="avatar" aria-hidden="true">DR</span>
+    </header>
+    <main class="main" id="content" tabindex="-1">
+      <div class="page">
+
+<a class="back" href="dashboard.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4"/><path d="m10 6-6 6 6 6"/></svg> Assessments</a>
+<div class="page-head">
+  <div>
+    <h1>Access Matrix · Patient Portal (staging)</h1>
+    <div class="head-meta">
+      <span class="chip accent" data-status="run:running"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9"/></svg>Running</span>
+      <span>Started 09:12 UTC · 14 min</span>
+      <span>Budget $0.62 of $1.50</span>
+      <span class="mono">run_8f2a1c</span>
+    </div>
+  </div>
+  <div class="head-actions">
+    <span class="chip neutral" title="Live updates off · polling every 5 seconds"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-14.9 4"/><path d="M4 12a8 8 0 0 1 14.9-4"/><path d="M19 4v4h-4"/><path d="M5 20v-4h4"/></svg> Live updates off · Polling 5s</span>
+    <button class="btn" type="button" data-toast="Steer box focused"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H8l-4 4V5a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2v10Z"/></svg> Steer</button>
+    <button class="btn btn-danger" type="button" data-dialog-open="dlg-stop"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/></svg> Stop run</button>
+    <button class="btn btn-ghost" type="button" data-dialog-open="dlg-kill">Kill run</button>
+  </div>
+</div>
+
+<div class="approval" role="alert">
+  <span class="appr-ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg></span>
+  <div class="appr-text">
+    <div class="appr-title">Approval needed · confirm-runner</div>
+    <div class="appr-fact">Replay 6 checks in a fresh environment · 24 requests to <span class="mono">portal.northstar.example</span> · <span class="deadline">expires in 4:32</span></div>
+  </div>
+  <div class="appr-controls">
+    <label class="sr-only" for="appr-note">Note</label>
+    <input class="input" id="appr-note" placeholder="Note (optional)">
+    <button class="btn btn-danger btn-sm" type="button" data-approval="deny">Deny</button>
+    <button class="btn btn-primary btn-sm" type="button" data-approval="approve">Approve</button>
+  </div>
+</div>
+
+<h2 class="section-head" style="margin:0 0 8px"><span>Run map</span></h2>
+<div class="stage-strip" aria-label="Assessment stages">
+  <div class="stage done"><span class="stage-node"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><span class="stage-label">Targets</span><span class="stage-state">Done</span></div>
+  <div class="stage done"><span class="stage-node"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><span class="stage-label">Authorization</span><span class="stage-state">Done</span></div>
+  <div class="stage active"><span class="stage-node"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9"/></svg></span><span class="stage-label">Matrix</span><span class="stage-state">Running</span></div>
+  <div class="stage"><span class="stage-node"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg></span><span class="stage-label">Confirm</span><span class="stage-state">Waiting</span></div>
+  <div class="stage"><span class="stage-node"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3Z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></svg></span><span class="stage-label">Report</span><span class="stage-state">Queued</span></div>
+</div>
+
+<div class="agent-grid">
+  <div class="agent-card">
+    <div class="agent-top"><span class="tile"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span><div><div class="agent-name">matrix-runner</div><div class="agent-role">Deterministic matrix</div></div><span class="chip accent" data-status="agent:running"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9"/></svg>Running</span></div>
+    <div class="agent-task">patient_a → patient_b reads · 240 of 384 checks</div>
+    <div class="agent-progress"><div class="meter accent"><span style="width:62%"></span></div><div class="ap-row"><span>62%</span><span>18 tool calls</span></div></div>
+  </div>
+  <div class="agent-card">
+    <div class="agent-top"><span class="tile"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M12 8V5"/><circle cx="12" cy="4" r="1"/><path d="M9 13h.01M15 13h.01"/><path d="M9 17h6"/></svg></span><div><div class="agent-name">ai-discovery</div><div class="agent-role">Optional discovery</div></div><span class="chip warn" data-status="agent:paused"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/></svg>Paused</span></div>
+    <div class="agent-task">Budget reached · $0.50 of $0.50</div>
+    <div class="agent-progress"><div class="ap-row"><span>0 leads confirmed</span><span>Paused</span></div></div>
+  </div>
+  <div class="agent-card">
+    <div class="agent-top"><span class="tile"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span><div><div class="agent-name">confirm-runner</div><div class="agent-role">Five-step replay</div></div><span class="chip warn" data-status="agent:waiting"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>Waiting</span></div>
+    <div class="agent-task">Fresh replay · 1 approval pending</div>
+    <div class="agent-progress"><div class="ap-row"><span>2 confirmed</span><span>1 waiting</span></div></div>
+  </div>
+</div>
+
+<div class="live-grid">
+  <section class="card transcript" aria-labelledby="tr-title">
+    <div class="card-head"><h2 class="card-title" id="tr-title">Transcript</h2><span class="muted" style="font-size:12px">4 events</span></div>
+    <div data-transcript aria-live="polite">
+      <div class="t-entry">
+        <span class="t-avatar"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M12 8V5"/><circle cx="12" cy="4" r="1"/><path d="M9 13h.01M15 13h.01"/><path d="M9 17h6"/></svg></span>
+        <div class="t-main">
+          <div class="t-head"><span class="t-agent">matrix-runner</span><span class="t-time">09:24:10 UTC</span></div>
+          <div class="tool-card">
+            <div class="tool-head"><svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 7 5 5-5 5"/><path d="M12 17h7"/></svg> http.request <span class="chip success"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>Completed</span></div>
+            <div class="tool-line"><span class="method">GET</span><span class="mono">/fhir/Patient/patient_b</span><span class="code-ok">200</span><span class="muted">as</span><span class="mono">patient_a</span></div>
+            <div class="tool-line">Marker <mark>MRK-B-7f3a</mark> in 4 fields · policy forbids patient_a → patient_b</div>
+          </div>
+        </div>
+      </div>
+      <div class="t-entry">
+        <span class="t-avatar"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+        <div class="t-main">
+          <div class="t-head"><span class="t-agent">confirm-runner</span><span class="t-time">09:24:18 UTC</span></div>
+          <p class="t-text">Waiting for approval · fresh replay of 6 checks</p>
+        </div>
+      </div>
+      <div class="t-entry">
+        <span class="t-avatar"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span>
+        <div class="t-main">
+          <div class="t-head"><span class="t-agent">matrix-runner</span><span class="t-time">09:24:02 UTC</span></div>
+          <div class="tool-card">
+            <div class="tool-head"><svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 7 5 5-5 5"/><path d="M12 17h7"/></svg> matrix.run <span class="chip accent"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9"/></svg>Running</span></div>
+            <div class="tool-line"><span class="mono">patient_a → patient_b</span><span class="muted">·</span><span class="mono">patient_c</span></div>
+            <div class="tool-line muted">240 of 384 checks complete · 2 flaws · 0 invalid</div>
+          </div>
+        </div>
+      </div>
+      <div class="t-entry">
+        <span class="t-avatar"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M6.5 6.5h.01M9.5 6.5h.01"/></svg></span>
+        <div class="t-main">
+          <div class="t-head"><span class="t-agent">ai-discovery</span><span class="t-time">09:21:44 UTC</span></div>
+          <p class="t-text">Paused · budget reached ($0.50 of $0.50)</p>
+        </div>
+      </div>
+    </div>
+    <form class="steer-form" data-steer-form>
+      <label class="sr-only" for="steer-input">Message the running agent</label>
+      <input class="input" id="steer-input" placeholder="Message the running agent">
+      <button class="btn btn-sm" type="submit"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 3-9.5 9.5"/><path d="M21 3 14 21l-2.5-8.5L3 10 21 3Z"/></svg> Send</button>
+    </form>
+  </section>
+
+  <div class="side-stack">
+    <section class="card" aria-labelledby="fact-title">
+      <div class="card-head"><h2 class="card-title" id="fact-title">Run facts</h2><span class="chip success" data-status="auth:valid"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>Valid</span></div>
+      <div class="card-body">
+        <dl class="kv compact">
+          <dt>Environment</dt><dd>Patient Portal (staging)</dd>
+          <dt>Authorization</dt><dd class="mono">AUTH-2026-0142</dd>
+          <dt>Type</dt><dd>Access Matrix</dd>
+          <dt>Engine</dt><dd>Deterministic matrix + optional AI</dd>
+          <dt>Elapsed</dt><dd>14 min 22 s</dd>
+          <dt>Checks</dt><dd>240 of 384 complete</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="budget-title">
+      <div class="card-head"><h2 class="card-title" id="budget-title">Budget</h2><span class="chip warn" data-status="agent:paused"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/></svg>Paused</span></div>
+      <div class="card-body">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:7px"><span style="font-size:13px;font-weight:600">$0.62 of $1.50</span><span class="muted" style="font-size:12px">AI discovery cap $0.50</span></div>
+        <div class="meter" aria-label="Budget used 41 percent"><span style="width:41%"></span></div>
+        <div style="display:flex;gap:8px;margin-top:12px"><button class="btn btn-sm" type="button" data-toast="Budget extended to $2.50">Extend budget</button><button class="btn btn-sm btn-danger" type="button" data-dialog-open="dlg-stop">Stop run</button></div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="conf-title">
+      <div class="card-head"><h2 class="card-title" id="conf-title">Confirmed findings</h2><a class="more" href="findings.html">View all <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16"/><path d="m14 6 6 6-6 6"/></svg></a></div>
+      <div class="mini-list">
+        <div class="mini-item"><span class="sev sev-critical" data-severity="critical"><span class="sev-dot"></span>Critical</span><div><a class="mi-title" href="finding-detail.html">Patient A reads Patient C record via $everything</a><div class="mi-meta">F-1041 · CWE-639 · 2h ago</div></div></div>
+        <div class="mini-item"><span class="sev sev-high" data-severity="high"><span class="sev-dot"></span>High</span><div><a class="mi-title" href="finding-detail.html">Patient B record readable by patient A</a><div class="mi-meta">F-1038 · CWE-639 · 2h ago</div></div></div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<dialog class="dialog" id="dlg-stop" role="alertdialog" aria-labelledby="dlg-stop-title">
+  <div class="dialog-head"><h2 id="dlg-stop-title">Stop run?</h2><button class="icon-btn" type="button" data-dialog-close aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="dialog-body"><p class="muted" style="font-size:13px">run_8f2a1c stops after the current request. Confirmed findings stay saved.</p></div>
+  <div class="dialog-foot"><button class="btn" type="button" data-dialog-close>Cancel</button><button class="btn btn-danger" type="button" data-dialog-close data-toast="Run stopped">Stop run</button></div>
+</dialog>
+<dialog class="dialog" id="dlg-kill" role="alertdialog" aria-labelledby="dlg-kill-title">
+  <div class="dialog-head"><h2 id="dlg-kill-title">Kill run?</h2><button class="icon-btn" type="button" data-dialog-close aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="dialog-body"><p class="muted" style="font-size:13px">Destroy the scan sandbox and stop all agents now.</p></div>
+  <div class="dialog-foot"><button class="btn" type="button" data-dialog-close>Cancel</button><button class="btn btn-danger" type="button" data-dialog-close data-toast="Run killed">Kill run</button></div>
+</dialog>
+      </div>
+    </main>
+  </div>
+</div>
+<dialog class="palette" id="palette" aria-labelledby="palette-title">
+  <h2 id="palette-title" class="sr-only">Find</h2>
+  <div class="palette-input">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input type="text" placeholder="Search pages, findings, environments" aria-label="Search">
+    <span class="kbd">Esc</span>
+  </div>
+  <div class="palette-list">
+    <div class="palette-group">Actions</div>
+    <button class="palette-item" type="button" data-href="assessment-wizard.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>New assessment</span><span class="kbd">G N</span></button>
+    <button class="palette-item" type="button" data-href="vendor-network.html?dialog=request"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 8 0l2.8 2.7a2 2 0 1 1-2.8 2.8"/><path d="m2 14 4 4"/><path d="m4 12 4 4"/></svg><span>Request vendor authorization</span></button>
+    <button class="palette-item" type="button" data-href="knowledge.html?dialog=add-knowledge"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11v17H4.5A2.5 2.5 0 0 1 2 17.5v-12Z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13v17h6.5a2.5 2.5 0 0 0 2.5-2.5v-12Z"/><path d="M6 7h2M6 11h2M16 7h2M16 11h2"/></svg><span>Add knowledge</span></button>
+    <div class="palette-group">Pages</div>
+    <button class="palette-item" type="button" data-href="home.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-7h6v7"/></svg><span>Home</span><span class="kbd">G H</span></button>
+    <button class="palette-item" type="button" data-href="dashboard.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Dashboard</span><span class="kbd">G O</span></button>
+    <button class="palette-item" type="button" data-href="findings.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span>Findings</span><span class="kbd">G I</span></button>
+    <button class="palette-item" type="button" data-href="vendor-network.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 8 0l2.8 2.7a2 2 0 1 1-2.8 2.8"/><path d="m2 14 4 4"/><path d="m4 12 4 4"/></svg><span>Vendor Network</span><span class="kbd">G V</span></button>
+    <button class="palette-item" type="button" data-href="knowledge.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11v17H4.5A2.5 2.5 0 0 1 2 17.5v-12Z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13v17h6.5a2.5 2.5 0 0 0 2.5-2.5v-12Z"/><path d="M6 7h2M6 11h2M16 7h2M16 11h2"/></svg><span>Knowledge</span><span class="kbd">G K</span></button>
+    <button class="palette-item" type="button" data-href="api-access.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 8.8-8.8"/><path d="m17 6 2.5 2.5"/><path d="m14.5 8.5 2.5 2.5"/></svg><span>API Access</span><span class="kbd">G Y</span></button>
+    <button class="palette-item" type="button" data-href="trust-page.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg><span>Trust page</span></button>
+    <button class="palette-item" type="button" data-href="settings.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.2 2h-.4a2 2 0 0 0-2 2v.2a2 2 0 0 1-1 1.7l-.4.3a2 2 0 0 1-2 0l-.2-.1a2 2 0 0 0-2.7.7l-.2.4a2 2 0 0 0 .7 2.7l.2.1a2 2 0 0 1 1 1.7v.5a2 2 0 0 1-1 1.7l-.2.1a2 2 0 0 0-.7 2.7l.2.4a2 2 0 0 0 2.7.7l.2-.1a2 2 0 0 1 2 0l.4.3a2 2 0 0 1 1 1.7V20a2 2 0 0 0 2 2h.4a2 2 0 0 0 2-2v-.2a2 2 0 0 1 1-1.7l.4-.3a2 2 0 0 1 2 0l.2.1a2 2 0 0 0 2.7-.7l.2-.4a2 2 0 0 0-.7-2.7l-.2-.1a2 2 0 0 1-1-1.7v-.5a2 2 0 0 1 1-1.7l.2-.1a2 2 0 0 0 .7-2.7l-.2-.4a2 2 0 0 0-2.7-.7l-.2.1a2 2 0 0 1-2 0l-.4-.3a2 2 0 0 1-1-1.7V4a2 2 0 0 0-2-2Z"/><circle cx="12" cy="12" r="3"/></svg><span>Settings</span><span class="kbd">G ,</span></button>
+    <div class="palette-group">Environments &amp; assets</div>
+    <button class="palette-item" type="button" data-href="live-assessment.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18Z"/></svg><span>Patient Portal (staging)</span><span class="kbd">FHIR R4</span></button>
+    <button class="palette-item" type="button" data-href="finding-detail.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18Z"/></svg><span>OpenEMR 8.0.0.3 (staging)</span><span class="kbd">FHIR R4</span></button>
+    <div class="palette-group">Findings</div>
+    <button class="palette-item" type="button" data-href="finding-detail.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span>F-1038 · Patient B record readable by patient A</span></button>
+    <button class="palette-item" type="button" data-href="finding-detail.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span>F-1041 · Patient A reads Patient C record via $everything</span></button>
+  </div>
+  <div class="palette-foot"><span><span class="kbd">↑</span><span class="kbd">↓</span> Move</span><span><span class="kbd">↵</span> Open</span><span><span class="kbd">Esc</span> Close</span></div>
+</dialog>
+<div class="toast-region" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

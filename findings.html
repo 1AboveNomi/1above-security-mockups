@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Findings · 1Above Security</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="app">
+  <button class="nav-scrim" type="button" data-nav-scrim hidden aria-label="Close navigation"></button>
+  <aside class="sidebar" id="sidebar" aria-label="Sidebar">
+  <button class="workspace" type="button" data-toast="Workspace switcher" aria-haspopup="menu">
+    <span class="ws-mark" aria-hidden="true">1A</span>
+    <span class="ws-name">Northstar Health</span>
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg>
+  </button>
+  <button class="find-btn" type="button" data-open-palette aria-label="Find, Command K">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Find</span><span class="kbd" aria-hidden="true">⌘K</span>
+  </button>
+  <nav class="nav" aria-label="Main">
+    <a class="nav-item" href="home.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-7h6v7"/></svg><span>Home</span></a>
+<a class="nav-item" href="dashboard.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Dashboard</span></a>
+<a class="nav-item" href="assessment-wizard.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M9 11h6"/><path d="M9 15h6"/></svg><span>Assessments</span></a>
+<a class="nav-item" href="findings.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span>Findings</span><span class="nav-badge" aria-label="3 open findings">3</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M6 8.5v7"/><path d="M18 15.5V11a3 3 0 0 0-3-3h-2.5"/><path d="m14 5.5-2.5 2.5L14 10.5"/></svg><span>Continuous</span></a>
+<a class="nav-item" href="supply-chain.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4 7.5 8 4.5 8-4.5"/><path d="M12 12v9"/></svg><span>Supply Chain</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></svg><span>Containers</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 0 0-7.1 7.1l1.7 1.7L12 21l7.1-6.6 1.7-1.7a5 5 0 0 0 0-7.1Z"/><path d="M3.5 12h4l1.5-3 2.5 6 2-4 1.5 1h5.5"/></svg><span>Devices</span></a>
+    <div class="nav-sep" role="separator"></div>
+    <a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg><span>Environments & Assets</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6Z"/></svg><span>Repositories</span></a>
+<a class="nav-item" href="vendor-network.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 8 0l2.8 2.7a2 2 0 1 1-2.8 2.8"/><path d="m2 14 4 4"/><path d="m4 12 4 4"/></svg><span>Vendor Network</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.07 4.93A10 10 0 0 0 6.99 3.34"/><path d="M2.29 9.62a10 10 0 1 0 19.02-1.27"/><path d="M16.24 7.76a6 6 0 1 0-8.01 8.91"/><circle cx="12" cy="12" r="2"/><path d="m13.41 10.59 5.66-5.66"/></svg><span>Discovery</span></a>
+<a class="nav-item" href="knowledge.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11v17H4.5A2.5 2.5 0 0 1 2 17.5v-12Z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13v17h6.5a2.5 2.5 0 0 0 2.5-2.5v-12Z"/><path d="M6 7h2M6 11h2M16 7h2M16 11h2"/></svg><span>Knowledge</span></a>
+<a class="nav-item" href="#" data-stub><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-4"/><path d="M9 7V2"/><path d="M15 7V2"/><path d="M6 7h12v4a6 6 0 0 1-12 0V7Z"/></svg><span>Integrations</span></a>
+<a class="nav-item" href="api-access.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 8.8-8.8"/><path d="m17 6 2.5 2.5"/><path d="m14.5 8.5 2.5 2.5"/></svg><span>API</span></a>
+  </nav>
+  <div class="nav-bottom">
+    <a class="nav-item" href="settings.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.2 2h-.4a2 2 0 0 0-2 2v.2a2 2 0 0 1-1 1.7l-.4.3a2 2 0 0 1-2 0l-.2-.1a2 2 0 0 0-2.7.7l-.2.4a2 2 0 0 0 .7 2.7l.2.1a2 2 0 0 1 1 1.7v.5a2 2 0 0 1-1 1.7l-.2.1a2 2 0 0 0-.7 2.7l.2.4a2 2 0 0 0 2.7.7l.2-.1a2 2 0 0 1 2 0l.4.3a2 2 0 0 1 1 1.7V20a2 2 0 0 0 2 2h.4a2 2 0 0 0 2-2v-.2a2 2 0 0 1 1-1.7l.4-.3a2 2 0 0 1 2 0l.2.1a2 2 0 0 0 2.7-.7l.2-.4a2 2 0 0 0-.7-2.7l-.2-.1a2 2 0 0 1-1-1.7v-.5a2 2 0 0 1 1-1.7l.2-.1a2 2 0 0 0 .7-2.7l-.2-.4a2 2 0 0 0-2.7-.7l-.2.1a2 2 0 0 1-2 0l-.4-.3a2 2 0 0 1-1-1.7V4a2 2 0 0 0-2-2Z"/><circle cx="12" cy="12" r="3"/></svg><span>Settings</span></a>
+    <div class="account">
+      <span class="avatar" aria-hidden="true">DR</span>
+      <span>
+        <span class="acc-name" style="display:block">Dana Reyes</span>
+        <span class="acc-mail" style="display:block">dana@northstar.example</span>
+      </span>
+    </div>
+  </div>
+</aside>
+  <div class="main-wrap">
+    <header class="mobile-bar">
+      <button class="icon-btn" type="button" data-nav-toggle aria-label="Menu" aria-expanded="false" aria-controls="sidebar"><svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      <span class="ws-mark" aria-hidden="true">1A</span>
+      <span class="ws-name">Northstar Health</span>
+      <span class="avatar" aria-hidden="true">DR</span>
+    </header>
+    <main class="main" id="content" tabindex="-1">
+      <div class="page">
+
+<div class="page-head">
+  <h1>Findings</h1>
+  <div class="head-actions">
+    <button class="btn btn-ghost" type="button" data-toast="4 leads are kept out of reports"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.07 4.93A10 10 0 0 0 6.99 3.34"/><path d="M2.29 9.62a10 10 0 1 0 19.02-1.27"/><path d="M16.24 7.76a6 6 0 1 0-8.01 8.91"/><circle cx="12" cy="12" r="2"/><path d="m13.41 10.59 5.66-5.66"/></svg> Leads <span class="muted" style="font-weight:400">4</span></button>
+    <a class="btn btn-primary" href="assessment-wizard.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> New assessment</a>
+  </div>
+</div>
+
+<div class="sev-sum" aria-label="All findings by severity">
+  <div class="sev-sum-item"><span class="sev-sum-label"><span class="sev-dot critical"></span>Critical</span><span class="sev-sum-count">1</span></div>
+  <div class="sev-sum-item"><span class="sev-sum-label"><span class="sev-dot high"></span>High</span><span class="sev-sum-count">3</span></div>
+  <div class="sev-sum-item"><span class="sev-sum-label"><span class="sev-dot medium"></span>Medium</span><span class="sev-sum-count">5</span></div>
+  <div class="sev-sum-item"><span class="sev-sum-label"><span class="sev-dot low"></span>Low</span><span class="sev-sum-count">3</span></div>
+</div>
+
+<div data-findings>
+  <div class="tabs" role="tablist" aria-label="Status">
+    <button class="tab" type="button" role="tab" aria-selected="true" data-fstatus-filter="all">All <span class="count">12</span></button>
+    <button class="tab" type="button" role="tab" aria-selected="false" data-fstatus-filter="confirmed">Confirmed <span class="count">3</span></button>
+    <button class="tab" type="button" role="tab" aria-selected="false" data-fstatus-filter="reported">Reported <span class="count">2</span></button>
+    <button class="tab" type="button" role="tab" aria-selected="false" data-fstatus-filter="fixed">Fixed <span class="count">4</span></button>
+    <button class="tab" type="button" role="tab" aria-selected="false" data-fstatus-filter="retest-passed">Retest passed <span class="count">2</span></button>
+    <button class="tab" type="button" role="tab" aria-selected="false" data-fstatus-filter="false-positive">False positive <span class="count">1</span></button>
+  </div>
+
+  <div class="toolbar" data-findings-toolbar>
+    <div class="search">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <label class="sr-only" for="findings-search">Search findings</label>
+      <input class="input" id="findings-search" type="search" placeholder="Search findings" data-findings-search>
+      <span class="kbd" aria-hidden="true">/</span>
+    </div>
+    <span class="select-wrap"><select class="select" aria-label="Severity" data-filter-severity><option value="" selected>Severity</option><option value="critical">Critical</option><option value="high">High</option><option value="medium">Medium</option><option value="low">Low</option></select><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+    <span class="select-wrap"><select class="select" aria-label="CWE" data-filter-type><option value="" selected>CWE</option><option value="cwe-639">CWE-639</option><option value="cwe-200">CWE-200</option><option value="cwe-613">CWE-613</option><option value="cwe-863">CWE-863</option><option value="cwe-1275">CWE-1275</option></select><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+    <span class="select-wrap"><select class="select" aria-label="Environment" data-filter-env><option value="" selected>Environment</option><option value="portal">Patient Portal</option><option value="openemr">OpenEMR</option><option value="hapi">HAPI FHIR</option></select><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+    <span class="spacer"></span>
+    <div class="seg" role="tablist" aria-label="View">
+      <button type="button" role="tab" aria-selected="true" data-tab-group="fview" data-tab="list"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg> List</button>
+      <button type="button" role="tab" aria-selected="false" data-tab-group="fview" data-tab="board"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="18" rx="1.5"/><rect x="14" y="3" width="7" height="12" rx="1.5"/></svg> Board</button>
+    </div>
+  </div>
+
+  <div class="bulk-bar" data-findings-bulk hidden>
+    <span><span data-bulk-count>0</span> selected</span>
+    <button class="btn btn-sm" type="button" data-bulk-action="Marked reported">Mark reported</button>
+    <button class="btn btn-sm" type="button" data-bulk-action="Retest queued">Retest selected</button>
+    <span class="spacer"></span>
+    <button class="btn btn-sm btn-ghost" type="button" data-bulk-clear>Clear</button>
+  </div>
+
+  <div data-panel-group="fview" data-panel="list" class="tab-panel">
+    <div class="table-wrap table-scroll">
+      <table class="table responsive">
+        <caption class="sr-only">Findings, sorted by severity</caption>
+        <thead>
+          <tr>
+            <th class="col-check" scope="col"><input type="checkbox" data-check-all aria-label="Select all findings"></th>
+            <th scope="col">Severity</th>
+            <th scope="col">Finding</th>
+            <th scope="col">CWE</th>
+            <th scope="col" class="num">CVSS</th>
+            <th scope="col">Status</th>
+            <th scope="col">Discovered</th>
+          </tr>
+        </thead>
+        <tbody>
+<tr data-fstatus="confirmed" data-severity="critical" data-type="cwe-639" data-env="portal" data-text="f-1041 patient a reads patient c record via $everything cwe-639 patient portal (staging) access matrix">
+  <td class="col-check"><input type="checkbox" class="row-check" aria-label="Select Patient A reads Patient C record via $everything"></td>
+  <td class="col-sev"><span class="sev sev-critical" data-severity="critical"><span class="sev-dot"></span>Critical</span></td>
+  <td class="col-title"><a class="name-link" href="finding-detail.html">Patient A reads Patient C record via $everything</a><div class="sub">F-1041 · Patient Portal (staging) · Access Matrix</div></td>
+  <td class="col-cwe mono">CWE-639</td>
+  <td class="col-cvss num num-val">9.1</td>
+  <td class="col-status"><span class="chip danger" data-status="finding:confirmed"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>Confirmed</span></td>
+  <td class="col-date muted nowrap">2h ago</td>
+</tr><tr data-fstatus="confirmed" data-severity="high" data-type="cwe-639" data-env="portal" data-text="f-1038 patient b record readable by patient a cwe-639 patient portal (staging) access matrix">
+  <td class="col-check"><input type="checkbox" class="row-check" aria-label="Select Patient B record readable by patient A"></td>
+  <td class="col-sev"><span class="sev sev-high" data-severity="high"><span class="sev-dot"></span>High</span></td>
+  <td class="col-title"><a class="name-link" href="finding-detail.html">Patient B record readable by patient A</a><div class="sub">F-1038 · Patient Portal (staging) · Access Matrix</div></td>
+  <td class="col-cwe mono">CWE-639</td>
+  <td class="col-cvss num num-val">7.5</td>
+  <td class="col-status"><span class="chip danger" data-status="finding:confirmed"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>Confirmed</span></td>
+  <td class="col-date muted nowrap">2h ago</td>
+</tr><tr data-fstatus="confirmed" data-severity="high" data-type="cwe-639" data-env="openemr" data-text="f-1035 north clinician reads south clinic patient cwe-639 openemr 8.0.0.3 (staging) access matrix">
+  <td class="col-check"><input type="checkbox" class="row-check" aria-label="Select North clinician reads South clinic patient"></td>
+  <td class="col-sev"><span class="sev sev-high" data-severity="high"><span class="sev-dot"></span>High</span></td>
+  <td class="col-title"><a class="name-link" href="finding-detail.html">North clinician reads South clinic patient</a><div class="sub">F-1035 · OpenEMR 8.0.0.3 (staging) · Access Matrix</div></td>
+  <td class="col-cwe mono">CWE-639</td>
+  <td class="col-cvss num num-val">8.1</td>
+  <td class="col-status"><span class="chip danger" data-status="finding:confirmed"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>Confirmed</span></td>
+  <td class="col-date muted nowrap">5h ago</td>
+</tr><tr data-fstatus="reported" data-severity="high" data-type="cwe-639" data-env="portal" data-text="f-1029 connected app reads ungranted patient cwe-639 patient portal (staging) access matrix">
+  <td class="col-check"><input type="checkbox" class="row-check" aria-label="Select Connected app reads ungranted patient"></td>
+  <td class="col-sev"><span class="sev sev-high" data-severity="high"><span class="sev-dot"></span>High</span></td>
+  <td class="col-title"><a class="name-link" href="finding-detail.html">Connected app reads ungranted patient</a><div class="sub">F-1029 · Patient Portal (staging) · Access Matrix</div></td>
+  <td class="col-cwe mono">CWE-639</td>
+  <td class="col-cvss num num-val">7.4</td>
+  <td class="col-status"><span class="chip neutral" data-status="finding:reported"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3Z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></svg>Reported</span></td>
+  <td class="col-date muted nowrap">1d ago</td>
+</tr><tr data-fstatus="reported" data-severity="medium" data-type="cwe-613" data-env="portal" data-text="f-1024 revoked login still works cwe-613 patient portal (staging) access matrix">
+  <td class="col-check"><input type="checkbox" class="row-check" aria-label="Select Revoked login still works"></td>
+  <td class="col-sev"><span class="sev sev-medium" data-severity="medium"><span class="sev-dot"></span>Medium</span></td>
+  <td class="col-title"><a class="name-link" href="finding-detail.html">Revoked login still works</a><div class="sub">F-1024 · Patient Portal (staging) · Access Matrix</div></td>
+  <td class="col-cwe mono">CWE-613</td>
+  <td class="col-cvss num num-val">5.9</td>
+  <td class="col-status"><span class="chip neutral" data-status="finding:reported"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3Z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></svg>Reported</span></td>
+  <td class="col-date muted nowrap">1d ago</td>
+</tr><tr data-fstatus="fixed" data-severity="medium" data-type="cwe-639" data-env="portal" data-text="f-1020 list endpoint returns unassigned patients cwe-639 patient portal (staging) access matrix">
+  <td class="col-check"><input type="checkbox" class="row-check" aria-label="Select List endpoint returns unassigned patients"></td>
+  <td class="col-sev"><span class="sev sev-medium" data-severity="medium"><span class="sev-dot"></span>Medium</span></td>
+  <td class="col-title"><a class="name-link" href="finding-detail.html">List endpoint returns unassigned patients</a><div class="sub">F-1020 · Patient Portal (staging) · Access Matrix</div></td>
+  <td class="col-cwe mono">CWE-639</td>
+  <td class="col-cvss num num-val">5.3</td>
+  <td class="col-status"><span class="chip accent" data-status="finding:fixed"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6.5a4.5 4.5 0 0 0-6 6L3 18l3 3 5.5-5.5a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.5-3.5Z"/></svg>Fixed</span></td>
+  <td class="col-date muted nowrap">3d ago</td>
+</tr><tr data-fstatus="fixed" data-severity="medium" data-type="cwe-200" data-env="hapi" data-text="f-1016 fhir _include leaks other patient cwe-200 hapi fhir 8.10 (partition off) access matrix">
+  <td class="col-check"><input type="checkbox" class="row-check" aria-label="Select FHIR _include leaks other patient"></td>
+  <td class="col-sev"><span class="sev sev-medium" data-severity="medium"><span class="sev-dot"></span>Medium</span></td>
+  <td class="col-title"><a class="name-link" href="finding-detail.html">FHIR _include leaks other patient</a><div class="sub">F-1016 · HAPI FHIR 8.10 (partition off) · Access Matrix</div></td>
+  <td class="col-cwe mono">CWE-200</td>
+  <td class="col-cvss num num-val">5.4</td>
+  <td class="col-status"><span class="chip accent" data-status="finding:fixed"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6.5a4.5 4.5 0 0 0-6 6L3 18l3 3 5.5-5.5a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.5-3.5Z"/></svg>Fixed</span></td>
+  <td class="col-date muted nowrap">4d ago</td>
+</tr><tr data-fstatus="fixed" data-severity="medium" data-type="cwe-639" data-env="portal" data-text="f-1012 portal document download idor cwe-639 patient portal (staging) access matrix">
+  <td class="col-check"><input type="checkbox" class="row-check" aria-label="Select Portal document download IDOR"></td>
+  <td class="col-sev"><span class="sev sev-medium" data-severity="medium"><span class="sev-dot"></span>Medium</span></td>
+  <td class="col-title"><a class="name-link" href="finding-detail.html">Portal document download IDOR</a><div class="sub">F-1012 · Patient Portal (staging) · Access Matrix</div></td>
+  <td class="col-cwe mono">CWE-639</td>
+  <td class="col-cvss num num-val">6.1</td>
+  <td class="col-status"><span class="chip accent" data-status="finding:fixed"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6.5a4.5 4.5 0 0 0-6 6L3 18l3 3 5.5-5.5a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.5-3.5Z"/></svg>Fixed</span></td>
+  <td class="col-date muted nowrap">6d ago</td>
+</tr><tr data-fstatus="retest-passed" data-severity="medium" data-type="cwe-863" data-env="hapi" data-text="f-1009 refresh token keeps write scope cwe-863 hapi fhir 8.10 (partition on) continuous">
+  <td class="col-check"><input type="checkbox" class="row-check" aria-label="Select Refresh token keeps write scope"></td>
+  <td class="col-sev"><span class="sev sev-medium" data-severity="medium"><span class="sev-dot"></span>Medium</span></td>
+  <td class="col-title"><a class="name-link" href="finding-detail.html">Refresh token keeps write scope</a><div class="sub">F-1009 · HAPI FHIR 8.10 (partition on) · Continuous</div></td>
+  <td class="col-cwe mono">CWE-863</td>
+  <td class="col-cvss num num-val">5.5</td>
+  <td class="col-status"><span class="chip success" data-status="finding:retest-passed"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>Retest passed</span></td>
+  <td class="col-date muted nowrap">8d ago</td>
+</tr><tr data-fstatus="fixed" data-severity="low" data-type="cwe-200" data-env="openemr" data-text="f-1006 openemr version disclosed in metadata cwe-200 openemr 8.0.0.3 (staging) continuous">
+  <td class="col-check"><input type="checkbox" class="row-check" aria-label="Select OpenEMR version disclosed in metadata"></td>
+  <td class="col-sev"><span class="sev sev-low" data-severity="low"><span class="sev-dot"></span>Low</span></td>
+  <td class="col-title"><a class="name-link" href="finding-detail.html">OpenEMR version disclosed in metadata</a><div class="sub">F-1006 · OpenEMR 8.0.0.3 (staging) · Continuous</div></td>
+  <td class="col-cwe mono">CWE-200</td>
+  <td class="col-cvss num num-val">3.7</td>
+  <td class="col-status"><span class="chip accent" data-status="finding:fixed"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6.5a4.5 4.5 0 0 0-6 6L3 18l3 3 5.5-5.5a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.5-3.5Z"/></svg>Fixed</span></td>
+  <td class="col-date muted nowrap">10d ago</td>
+</tr><tr data-fstatus="retest-passed" data-severity="low" data-type="cwe-1275" data-env="portal" data-text="f-1002 session cookie missing samesite cwe-1275 patient portal (staging) continuous">
+  <td class="col-check"><input type="checkbox" class="row-check" aria-label="Select Session cookie missing SameSite"></td>
+  <td class="col-sev"><span class="sev sev-low" data-severity="low"><span class="sev-dot"></span>Low</span></td>
+  <td class="col-title"><a class="name-link" href="finding-detail.html">Session cookie missing SameSite</a><div class="sub">F-1002 · Patient Portal (staging) · Continuous</div></td>
+  <td class="col-cwe mono">CWE-1275</td>
+  <td class="col-cvss num num-val">3.1</td>
+  <td class="col-status"><span class="chip success" data-status="finding:retest-passed"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>Retest passed</span></td>
+  <td class="col-date muted nowrap">12d ago</td>
+</tr><tr data-fstatus="false-positive" data-severity="low" data-type="cwe-200" data-env="portal" data-text="f-0998 clinic directory flagged as leak cwe-200 patient portal (staging) continuous">
+  <td class="col-check"><input type="checkbox" class="row-check" aria-label="Select Clinic directory flagged as leak"></td>
+  <td class="col-sev"><span class="sev sev-low" data-severity="low"><span class="sev-dot"></span>Low</span></td>
+  <td class="col-title"><a class="name-link" href="finding-detail.html">Clinic directory flagged as leak</a><div class="sub">F-0998 · Patient Portal (staging) · Continuous</div></td>
+  <td class="col-cwe mono">CWE-200</td>
+  <td class="col-cvss num num-val">0.0</td>
+  <td class="col-status"><span class="chip neutral" data-status="finding:false-positive"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m6 6 12 12"/></svg>False positive</span></td>
+  <td class="col-date muted nowrap">14d ago</td>
+</tr>
+          <tr class="empty-row" hidden><td colspan="7"><div class="empty"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>No matches</span><button class="btn btn-sm" type="button" data-clear-filters>Clear filters</button></div></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div data-panel-group="fview" data-panel="board" class="tab-panel" hidden>
+    <div class="board"><section class="board-col" aria-label="Confirmed"><div class="board-col-head"><span>Confirmed</span><span class="count">3</span></div><div class="board-card">
+  <span class="sev sev-critical" data-severity="critical"><span class="sev-dot"></span>Critical</span>
+  <a class="bc-title" href="finding-detail.html">Patient A reads Patient C record via $everything</a>
+  <div class="bc-meta"><span class="mono">CWE-639</span><span>CVSS 9.1</span><span>2h ago</span></div>
+</div><div class="board-card">
+  <span class="sev sev-high" data-severity="high"><span class="sev-dot"></span>High</span>
+  <a class="bc-title" href="finding-detail.html">Patient B record readable by patient A</a>
+  <div class="bc-meta"><span class="mono">CWE-639</span><span>CVSS 7.5</span><span>2h ago</span></div>
+</div><div class="board-card">
+  <span class="sev sev-high" data-severity="high"><span class="sev-dot"></span>High</span>
+  <a class="bc-title" href="finding-detail.html">North clinician reads South clinic patient</a>
+  <div class="bc-meta"><span class="mono">CWE-639</span><span>CVSS 8.1</span><span>5h ago</span></div>
+</div></section><section class="board-col" aria-label="Reported"><div class="board-col-head"><span>Reported</span><span class="count">2</span></div><div class="board-card">
+  <span class="sev sev-high" data-severity="high"><span class="sev-dot"></span>High</span>
+  <a class="bc-title" href="finding-detail.html">Connected app reads ungranted patient</a>
+  <div class="bc-meta"><span class="mono">CWE-639</span><span>CVSS 7.4</span><span>1d ago</span></div>
+</div><div class="board-card">
+  <span class="sev sev-medium" data-severity="medium"><span class="sev-dot"></span>Medium</span>
+  <a class="bc-title" href="finding-detail.html">Revoked login still works</a>
+  <div class="bc-meta"><span class="mono">CWE-613</span><span>CVSS 5.9</span><span>1d ago</span></div>
+</div></section><section class="board-col" aria-label="Fixed"><div class="board-col-head"><span>Fixed</span><span class="count">4</span></div><div class="board-card">
+  <span class="sev sev-medium" data-severity="medium"><span class="sev-dot"></span>Medium</span>
+  <a class="bc-title" href="finding-detail.html">List endpoint returns unassigned patients</a>
+  <div class="bc-meta"><span class="mono">CWE-639</span><span>CVSS 5.3</span><span>3d ago</span></div>
+</div><div class="board-card">
+  <span class="sev sev-medium" data-severity="medium"><span class="sev-dot"></span>Medium</span>
+  <a class="bc-title" href="finding-detail.html">FHIR _include leaks other patient</a>
+  <div class="bc-meta"><span class="mono">CWE-200</span><span>CVSS 5.4</span><span>4d ago</span></div>
+</div><div class="board-card">
+  <span class="sev sev-medium" data-severity="medium"><span class="sev-dot"></span>Medium</span>
+  <a class="bc-title" href="finding-detail.html">Portal document download IDOR</a>
+  <div class="bc-meta"><span class="mono">CWE-639</span><span>CVSS 6.1</span><span>6d ago</span></div>
+</div><div class="board-card">
+  <span class="sev sev-low" data-severity="low"><span class="sev-dot"></span>Low</span>
+  <a class="bc-title" href="finding-detail.html">OpenEMR version disclosed in metadata</a>
+  <div class="bc-meta"><span class="mono">CWE-200</span><span>CVSS 3.7</span><span>10d ago</span></div>
+</div></section><section class="board-col" aria-label="Retest passed"><div class="board-col-head"><span>Retest passed</span><span class="count">2</span></div><div class="board-card">
+  <span class="sev sev-medium" data-severity="medium"><span class="sev-dot"></span>Medium</span>
+  <a class="bc-title" href="finding-detail.html">Refresh token keeps write scope</a>
+  <div class="bc-meta"><span class="mono">CWE-863</span><span>CVSS 5.5</span><span>8d ago</span></div>
+</div><div class="board-card">
+  <span class="sev sev-low" data-severity="low"><span class="sev-dot"></span>Low</span>
+  <a class="bc-title" href="finding-detail.html">Session cookie missing SameSite</a>
+  <div class="bc-meta"><span class="mono">CWE-1275</span><span>CVSS 3.1</span><span>12d ago</span></div>
+</div></section></div>
+  </div>
+</div>
+      </div>
+    </main>
+  </div>
+</div>
+<dialog class="palette" id="palette" aria-labelledby="palette-title">
+  <h2 id="palette-title" class="sr-only">Find</h2>
+  <div class="palette-input">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input type="text" placeholder="Search pages, findings, environments" aria-label="Search">
+    <span class="kbd">Esc</span>
+  </div>
+  <div class="palette-list">
+    <div class="palette-group">Actions</div>
+    <button class="palette-item" type="button" data-href="assessment-wizard.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>New assessment</span><span class="kbd">G N</span></button>
+    <button class="palette-item" type="button" data-href="vendor-network.html?dialog=request"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 8 0l2.8 2.7a2 2 0 1 1-2.8 2.8"/><path d="m2 14 4 4"/><path d="m4 12 4 4"/></svg><span>Request vendor authorization</span></button>
+    <button class="palette-item" type="button" data-href="knowledge.html?dialog=add-knowledge"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11v17H4.5A2.5 2.5 0 0 1 2 17.5v-12Z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13v17h6.5a2.5 2.5 0 0 0 2.5-2.5v-12Z"/><path d="M6 7h2M6 11h2M16 7h2M16 11h2"/></svg><span>Add knowledge</span></button>
+    <div class="palette-group">Pages</div>
+    <button class="palette-item" type="button" data-href="home.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-7h6v7"/></svg><span>Home</span><span class="kbd">G H</span></button>
+    <button class="palette-item" type="button" data-href="dashboard.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Dashboard</span><span class="kbd">G O</span></button>
+    <button class="palette-item" type="button" data-href="findings.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span>Findings</span><span class="kbd">G I</span></button>
+    <button class="palette-item" type="button" data-href="vendor-network.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 8 0l2.8 2.7a2 2 0 1 1-2.8 2.8"/><path d="m2 14 4 4"/><path d="m4 12 4 4"/></svg><span>Vendor Network</span><span class="kbd">G V</span></button>
+    <button class="palette-item" type="button" data-href="knowledge.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11v17H4.5A2.5 2.5 0 0 1 2 17.5v-12Z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13v17h6.5a2.5 2.5 0 0 0 2.5-2.5v-12Z"/><path d="M6 7h2M6 11h2M16 7h2M16 11h2"/></svg><span>Knowledge</span><span class="kbd">G K</span></button>
+    <button class="palette-item" type="button" data-href="api-access.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 8.8-8.8"/><path d="m17 6 2.5 2.5"/><path d="m14.5 8.5 2.5 2.5"/></svg><span>API Access</span><span class="kbd">G Y</span></button>
+    <button class="palette-item" type="button" data-href="trust-page.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg><span>Trust page</span></button>
+    <button class="palette-item" type="button" data-href="settings.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.2 2h-.4a2 2 0 0 0-2 2v.2a2 2 0 0 1-1 1.7l-.4.3a2 2 0 0 1-2 0l-.2-.1a2 2 0 0 0-2.7.7l-.2.4a2 2 0 0 0 .7 2.7l.2.1a2 2 0 0 1 1 1.7v.5a2 2 0 0 1-1 1.7l-.2.1a2 2 0 0 0-.7 2.7l.2.4a2 2 0 0 0 2.7.7l.2-.1a2 2 0 0 1 2 0l.4.3a2 2 0 0 1 1 1.7V20a2 2 0 0 0 2 2h.4a2 2 0 0 0 2-2v-.2a2 2 0 0 1 1-1.7l.4-.3a2 2 0 0 1 2 0l.2.1a2 2 0 0 0 2.7-.7l.2-.4a2 2 0 0 0-.7-2.7l-.2-.1a2 2 0 0 1-1-1.7v-.5a2 2 0 0 1 1-1.7l.2-.1a2 2 0 0 0 .7-2.7l-.2-.4a2 2 0 0 0-2.7-.7l-.2.1a2 2 0 0 1-2 0l-.4-.3a2 2 0 0 1-1-1.7V4a2 2 0 0 0-2-2Z"/><circle cx="12" cy="12" r="3"/></svg><span>Settings</span><span class="kbd">G ,</span></button>
+    <div class="palette-group">Environments &amp; assets</div>
+    <button class="palette-item" type="button" data-href="live-assessment.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18Z"/></svg><span>Patient Portal (staging)</span><span class="kbd">FHIR R4</span></button>
+    <button class="palette-item" type="button" data-href="finding-detail.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18Z"/></svg><span>OpenEMR 8.0.0.3 (staging)</span><span class="kbd">FHIR R4</span></button>
+    <div class="palette-group">Findings</div>
+    <button class="palette-item" type="button" data-href="finding-detail.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span>F-1038 · Patient B record readable by patient A</span></button>
+    <button class="palette-item" type="button" data-href="finding-detail.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span>F-1041 · Patient A reads Patient C record via $everything</span></button>
+  </div>
+  <div class="palette-foot"><span><span class="kbd">↑</span><span class="kbd">↓</span> Move</span><span><span class="kbd">↵</span> Open</span><span><span class="kbd">Esc</span> Close</span></div>
+</dialog>
+<div class="toast-region" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
