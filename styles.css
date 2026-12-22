@@ -1,5 +1,5 @@
 /* 1Above Security healthcare UI mockups — shared styles
-   Tokens follow docs/HEALTHCARE-UI-WIREFRAMES.md, docs/UX-SYSTEM.md and the Strix app audit. */
+   Tokens and components for the 1Above Security healthcare access-verification workspace. */
 
 :root {
   --bg: #0a0a0a;

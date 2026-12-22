@@ -1904,7 +1904,7 @@ def page_settings():
     <div class="card-head"><h2 class="card-title" id="eng-title">Engines</h2></div>
     <div class="setting-row"><div class="setting-main"><div class="setting-name">Deterministic matrix</div><div class="setting-desc">Built-in · 1.14.0 · always on</div></div><div class="setting-ctrl">{switch(True, "Deterministic matrix", "disabled")}</div></div>
     <div class="setting-row"><div class="setting-main"><div class="setting-name">OpenCode</div><div class="setting-desc">AI discovery · 2.6.6</div></div><div class="setting-ctrl">{switch(True, "OpenCode")}</div></div>
-    <div class="setting-row"><div class="setting-main"><div class="setting-name">Strix</div><div class="setting-desc">Optional engine · 1.8.1</div></div><div class="setting-ctrl">{switch(False, "Strix")}</div></div>
+    <div class="setting-row"><div class="setting-main"><div class="setting-name">OpenCode</div><div class="setting-desc">Optional discovery engine · 2.6.6</div></div><div class="setting-ctrl">{switch(False, "OpenCode")}</div></div>
   </section>
 </div>
 
@@ -2094,7 +2094,7 @@ def page_index():
       <span style="font-size:13px;font-weight:600">1Above Security · Healthcare UI mockups</span>
     </div>
     <h1>Clickable mockup gallery</h1>
-    <p class="lede">Strix-class healthcare access-verification workspace: near-black surfaces, white pill primary actions, compact tables, inline SVG icons, synthetic data only. Every page is a static HTML file with shared CSS and minimal JavaScript; no external fonts, CDNs or network requests.</p>
+    <p class="lede">1Above Security healthcare access-verification workspace: near-black surfaces, white pill primary actions, compact tables, inline SVG icons, synthetic data only. Every page is a static HTML file with shared CSS and minimal JavaScript; no external fonts, CDNs or network requests.</p>
   </div>
   <div class="head-actions" style="align-items:center">
     <a class="btn" href="home.html">Open Home</a>
@@ -2128,7 +2128,7 @@ def page_index():
       <li>10px card radius; 7–8px inputs and small buttons; 999px primary pill and chips.</li>
       <li>Geist with system sans fallback; Geist Mono with system monospace for paths, hashes, HTTP and code.</li>
       <li>Lucide-like inline SVG line icons, 16px grid, no external icon font or image.</li>
-      <li>No gradients, glass, glow, competitor logos or competitor assets.</li>
+      <li>No gradients, glass, glow, third-party logos or third-party assets.</li>
     </ul>
   </section>
   <section class="note-card">
